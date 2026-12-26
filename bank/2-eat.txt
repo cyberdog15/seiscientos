@@ -1,0 +1,325 @@
+@pescado|eat|A fish or seafood you'd find at the market|A small, ferociously ugly crustacean from the Gulf of Cádiz, thrown into rice and soup for years because nobody would pay for it. Now chefs fight over it.
+1: Merluza|Hake|Pescadilla; Gambas|Prawns|Shrimp|Gamba|Prawn; Salmón|Salmon; Pulpo|Octopus; Mejillones|Mussels|Mejillón; Calamares|Squid|Calamar; Sardinas|Sardines|Sardina
+3: Atún|Tuna|Bluefin tuna|Atún rojo; Bacalao|Cod; Dorada|Gilthead bream|Sea bream; Lubina|Sea bass; Boquerones|Anchovies|Anchovy|Anchoa|Boquerón|Anchoas; Almejas|Clams|Almeja; Langostinos|King prawns|Langostino; Lenguado|Sole; Rape|Monkfish; Sepia|Cuttlefish|Choco|Jibia; Bonito|Bonito del norte|Albacore; Trucha|Trout; Cigalas|Langoustine|Cigala|Langoustines; Percebes|Goose barnacles|Barnacles; Pez espada|Swordfish|Emperador; Langosta|Spiny lobster|Lobster; Ostras|Oysters|Oyster|Ostra; Navajas|Razor clams|Navaja; Cangrejo|Crab|Crabs; Gallo|Megrim; Bogavante|European lobster; Berberechos|Cockles|Berberecho
+8: Besugo|Red bream; Caballa|Mackerel; Jurel|Horse mackerel|Chicharro; Salmonete|Red mullet|Salmonetes; Rodaballo|Turbot; Mero|Grouper; Bacaladilla|Blue whiting|Bacaladillas; Pescadilla de enroscar; Raya|Skate|Ray; Cazón|Dogfish|School shark; Centollo|Spider crab|Txangurro; Nécora|Velvet crab|Nécoras; Buey de mar|Brown crab|Edible crab; Vieiras|Scallops|Vieira|Scallop; Zamburiñas|Zamburiña|Variegated scallops; Chipirones|Baby squid|Chipirón; Puntillitas|Chopitos; Coquinas|Tellinas|Wedge clams|Tellina; Carabineros|Carabinero|Scarlet prawn; Quisquillas|Quisquilla; Camarones|Camarón; Erizo de mar|Sea urchin|Oricios|Erizos; Cabracho|Scorpion fish|Rascasse|Rascacio; Congrio|Conger eel|Conger; Anguila|Eel; Angulas|Baby eels|Elvers; Sargo|White bream; Acedías|Acedía|Wedge sole; Pijota|Pijotas; Corvina|Meagre; Pargo|Red porgy; Breca|Pandora|Bréca; Caracoles de mar|Sea snails|Caracola|Bígaros|Winkles|Periwinkles; Cañaíllas|Cañaílla|Murex; Pota|Volador|Flying squid; Panga; Tilapia; Perca|Nile perch|Perch; Fletán|Halibut; Gallineta|Redfish; Cabrilla; Mojarra; Huevas|Fish roe|Roe; Mojama; Surimi|Crab sticks|Palitos de cangrejo|Palitos de mar; Gulas|Fake eels; Kokotxas|Cocochas|Hake cheeks; Cangrejo de río|Crayfish; Gamba blanca de Huelva|Gamba blanca; Gamba roja de Dénia|Gamba roja; Arenque|Herring; Lamprea|Lamprey; Tiburón|Shark; Virrey|Alfonsino|Palometa roja; Melva; Bonito del Cantábrico en lata|Ventresca|Tuna belly
+9: Vieja|Parrotfish; Cherne|Wreckfish; Sama; Bocinegro; Lapas|Limpets|Lapa; Burgados; Búsano|Búsanos; Morena|Moray|Moray eel; Lota; Maragota|Maragotas|Wrasse; Faneca|Fanecas|Pouting; Abadejo|Pollack|Pollock; Eglefino|Haddock; Aligote; Boga|Bogas; Salpa|Salema; Oblada; Dentón|Dentex; Palometa|Japuta|Pomfret; Lirio|Blackfin; Llampuga|Dorado|Lampuga|Mahi mahi; Raor|Raors|Razor fish; Lisa|Mújol|Grey mullet|Mullet|Múgil; Chanquetes|Chanquete; Aguja|Garfish|Needlefish; Paparda|Saury; Bacoreta; Marrajo|Mako|Mako shark; Tintorera|Quella|Blue shark; Pintarroja|Catshark; Sable|Pez sable|Scabbardfish; Pez limón|Lechola|Serviola|Amberjack; Lechas|Verderol; Palometón; Baila|Spotted bass; Herrera; Garneo|Rubio|Gurnard|Lluerna; Araña|Weever|Escorpión|Faneca brava; Rata|Stargazer; Pez San Pedro|John Dory|San Martiño|San Pedro; Pez ballesta|Triggerfish; Platija|Plaice|Solla; Rémol|Brill|Coruxo; Tapaculo|Tapaculos; Peluda|Peludas; Esturión|Sturgeon; Sábalo|Shad; Reo|Sea trout; Carpa|Carp; Lucio|Pike; Tenca|Tench|Tencas; Barbo|Barbel; Siluro|Catfish; Pejerrey|Silverside; Abuela; Morralla|Small fry; Holoturia|Espardeña|Espardenyes|Sea cucumber; Santiaguiño|Santiaguiños|Slipper lobster; Cigarra de mar|Cigarra; Canana; Gamba cristal|Cristal; Gamba alistada|Alistado|Alistados; Puntilla; Globito|Globitos|Bobtail squid; Bocas de la Isla|Boca de la Isla|Fiddler crab claw; Barrilete; Coñeta|Cangrejo moro; Pulga de mar; Ortiguilla|Ortiguillas|Sea anemone; Concha fina; Almeja babosa|Babosa; Almeja japónica|Japónica; Almeja fina; Escupiña|Escopinyes|Warty venus; Chirla|Chirlas; Longueirón|Longueirones; Volandeira|Volandeiras; Dátil de mar; Peonza|Peonzas; Mincha; Cadelucha; Abalón|Abalone|Oreja de mar; Ballena|Whale; Medregal; Peto|Wahoo; Tableta; Alfonsiño|Alfonsiños; Fula; Cabozo; Salmón ahumado|Smoked salmon
+G: Galera|Galeras|Mantis shrimp
++*Merluza: "Tener una merluza" also means being properly drunk.
++Gambas: Sniff the head, not the tail. That's where freshness gives up first.
++*Salmón: The first salmon caught each year in Asturias, the "campanu", is auctioned for thousands.
++Pulpo: The best octopus cooks, the pulpeiras, traditionally come from O Carballiño, which has no sea.
++Mejillones: Galicia is one of the biggest mussel growers on Earth.
++Calamares: Madrid's favourite sandwich filling, 350 km from any beach.
++*Sardinas: "Around the Virgen del Carmen, they drip on the bread": summer sardines are the fat ones.
++Atún: In Cádiz it's caught in the almadraba, a maze of nets used since the Phoenicians.
++*Bacalao: A fish Spain barely catches at home, cooked in dozens of traditional recipes.
++*Dorada: The gold bar between its eyes gives it the name.
++*Lubina: Baked under a mountain of salt, which you break with a spoon.
++Boquerones: Same fish as the anchovy. The vinegar or the salt decides its name.
++Almejas: The market test: tap one. If it doesn't close, leave it.
++*Langostinos: Sanlúcar and Vinaròs both say theirs are the best, and neither will budge.
++*Lenguado: The first fish many children are given, boneless and in the pan with butter.
++*Rape: The face is so ugly that shops usually sell it already beheaded.
++Sepia: It looks like a squid that let itself go, and it tastes better.
++*Bonito: July to September in the north. The rest of the year it lives in jars.
++*Trucha: Navarra stuffs it with ham.
++*Cigalas: "Cigalita" is also what they call a small treat you didn't need.
++*Percebes: Collectors time the waves and jump. The rougher the rock, the better the barnacle.
++*Pez espada: In Madrid's shops it's called "emperador", emperor.
++*Langosta: Menorca's lobster stew is why the King used to sail to Fornells.
++*Ostras: "¡Ostras!" is the polite way to not swear.
++*Navajas: They hide upright in the sand. A pinch of salt makes them pop up.
++*Cangrejo: Crabs walk sideways, and so do some politicians, says every cartoon.
++Gallo: Sole's cheaper cousin, and nobody at the table notices.
++*Bogavante: Blue when alive, red in the pot, scary on the bill.
++Berberechos: The best tins, from the Galician rías, cost more than a dinner out.
+@fruta|eat|A fruit or vegetable from the market|A wild-looking thistle stalk that Aragón, Navarra and La Rioja eat with almond sauce at Christmas. Growers bury the plant in soil to keep it white.
+1: Naranja|Orange|Oranges|Naranjas; Tomate|Tomato|Tomatoes|Tomates; Manzana|Apple|Apples|Manzanas; Plátano|Banana|Bananas|Plátano de Canarias; Patata|Potato|Potatoes|Papa; Sandía|Watermelon; Melón|Melon
+3: Fresa|Strawberry|Strawberries|Fresas|Fresón; Uva|Grape|Grapes|Uvas; Limón|Lemon|Lemons; Pera|Pear|Pears; Melocotón|Peach|Peaches; Cebolla|Onion|Onions; Lechuga|Lettuce; Pimiento|Pepper|Peppers|Red pepper|Green pepper; Pepino|Cucumber; Zanahoria|Carrot|Carrots; Ajo|Garlic; Mandarina|Mandarin|Tangerine|Clementine|Clementina; Cereza|Cherry|Cherries|Cerezas; Calabacín|Courgette|Zucchini; Berenjena|Aubergine|Eggplant; Higo|Fig|Figs|Higos|Breva; Kiwi; Piña|Pineapple; Alcachofa|Artichoke|Artichokes; Espinacas|Spinach; Aguacate|Avocado; Judías verdes|Green beans; Ciruela|Plum|Plums; Granada|Pomegranate
+8: Nectarina|Nectarine; Albaricoque|Apricot|Apricots; Níspero|Loquat|Nísperos; Caqui|Persimmon|Kaki; Chirimoya|Custard apple|Cherimoya; Mango; Paraguaya|Paraguayo|Flat peach; Frambuesa|Raspberry|Raspberries; Mora|Blackberry|Blackberries|Moras; Arándano|Blueberry|Blueberries|Arándanos; Pomelo|Grapefruit; Lima|Lime; Coco|Coconut; Papaya; Coliflor|Cauliflower; Brócoli|Broccoli; Repollo|Cabbage|Col; Lombarda|Red cabbage; Puerro|Leek|Leeks; Apio|Celery; Calabaza|Pumpkin|Squash; Espárrago|Asparagus|Espárragos|Espárragos trigueros; Acelga|Chard|Swiss chard|Acelgas; Guisantes|Peas; Habas|Broad beans; Champiñón|Mushroom|Mushrooms|Champiñones|Setas; Rábano|Radish|Radishes|Rabanitos; Nabo|Turnip; Remolacha|Beetroot|Beet; Boniato|Sweet potato|Batata; Maíz|Corn|Sweetcorn|Mazorca; Membrillo|Quince; Castaña|Chestnut|Chestnuts|Castañas; Coles de Bruselas|Brussels sprouts; Endivia|Endive|Chicory; Escarola|Curly endive; Rúcula|Rocket|Arugula; Canónigos|Lamb's lettuce; Cogollos|Little gem|Cogollos de Tudela; Berros|Watercress; Cebolleta|Spring onion; Chalota|Shallot; Perejil|Parsley; Guindilla|Chilli|Chili; Pimiento de Padrón|Padrón peppers; Nuez|Walnut|Walnuts|Nueces; Almendra|Almond|Almonds; Aceituna|Olive|Olives; Grelos|Turnip tops; Berza|Kale|Col rizada; Alubias|Beans|White beans; Dátil|Date|Dates; Higo chumbo|Prickly pear|Chumbo; Frutas del bosque|Berries; Tomate cherry|Cherry tomato|Cherry tomatoes; Judía plana|Ferradura
+9: Romanesco; Borraja|Borage; Pencas; Colinabo|Kohlrabi; Chirivía|Parsnip; Salsifí|Salsify; Hinojo|Fennel; Raf|Tomate raf; Tomate rosa|Rosa de Barbastro|Pink tomato; Tomate de colgar|Tomate ramallet; Corazón de buey|Oxheart tomato; Piquillo|Pimiento del piquillo; Ñora; Pimiento de Gernika|Gernika; Guindilla de Ibarra|Piparra|Piparras; Calçot|Calçots; Ajo negro|Black garlic; Ajo morado de Las Pedroñeras|Purple garlic; Ajos tiernos|Ajetes; Cebolla de Figueres|Cebolla de Figueras; Cebolla de Fuentes de Ebro; Níscalo|Níscalos|Rovellón; Boletus|Porcini; Trufa negra|Truffle|Trufa; Seta de cardo; Garrofó; Okra; Jengibre|Ginger; Yuca|Cassava; Ñame|Yam; Chayote|Chayota; Papa negra|Yema de huevo; Patata violeta|Vitelotte; Kale; Pak choi|Bok choy; Alfalfa|Brotes|Sprouts|Bean sprouts; Achicoria|Radicchio; Lollo rosso; Lechuga romana|Romaine; Iceberg; Acedera|Sorrel; Verdolaga|Purslane; Tagarninas|Tagarnina|Cardillos; Collejas|Colleja; Alcaparra|Caper|Capers; Alcaparrones|Alcaparrón; Albahaca|Basil; Hierbabuena|Mint|Menta; Cilantro|Coriander; Tomillo|Thyme; Romero|Rosemary; Laurel|Bay leaf; Eneldo|Dill; Maracuyá|Passion fruit; Guayaba|Guava; Lichi|Lychee; Rambután; Pitaya|Pitahaya|Dragon fruit; Carambola|Star fruit; Kumquat; Bergamota|Bergamot; Cidra|Citron; Naranja sanguina|Sanguina|Blood orange; Naranja amarga|Seville orange|Bitter orange; Picota|Picotas del Jerte; Guinda|Sour cherry|Guindas; Grosella|Redcurrant|Currants|Grosellas; Endrina|Sloe|Sloes; Madroño|Strawberry tree fruit|Madroños; Serba|Serbas; Acerola|Azarole; Azufaifa|Jínjol|Jujube; Algarroba|Carob; Chufa|Chufas|Tiger nut; Ciruela claudia|Greengage|Claudia; Melocotón de Calanda|Calanda; Pera conferencia|Conference; Pera limonera|Ercolina|Blanquilla; Manzana reineta|Reineta; Manzana golden|Golden; Piel de sapo; Melón cantalupo|Cantaloupe|Galia; Avellana|Hazelnut|Hazelnuts; Pistacho|Pistachio; Piñón|Pine nut|Pine nuts; Cacahuete|Peanut; Altramuz|Lupin beans; Edamame; Soja|Soy; Tamarillo; Physalis; Nashi|Asian pear
+G: Cardo|Cardoon
++Naranja: The street oranges of Seville are too bitter to eat. Many go to Britain for marmalade.
++*Tomate: Spain got it from the Americas, was suspicious for years, then built its kitchen on it.
++Manzana: Asturias grows hundreds of kinds, most of them to drink.
++Plátano: Canarian ones have black speckles, and the islands turned the speckles into an advert.
++Patata: The Canaries still grow small old varieties close to the ones first brought from the Andes.
++Sandía: Slap it. If it sounds hollow, it's ready.
++Melón: "A melon must be opened to know if it's good" is also what they say about husbands.
++Fresa: Huelva grows most of Europe's early strawberries.
++Uva: Vinalopó grapes grow inside paper bags so they reach New Year's Eve perfect.
++Limón: Murcia is Europe's lemon garden.
++Pera: "Ser la pera" means being the absolute limit, good or bad.
++Melocotón: Calanda ties a paper bag around every single one on the tree.
++Cebolla: "Contigo, pan y cebolla": with you, even bread and onion will do.
++Lechuga: Murcia fills Europe's salad bowls in winter.
++Pimiento: "Me importa un pimiento": I couldn't care less, literally a pepper.
++Pepino: The gazpacho ingredient that comes back to say hello all afternoon.
++Zanahoria: Every Spanish mother: "Have you ever seen a rabbit with glasses?"
++*Ajo: Las Pedroñeras, in Cuenca, calls itself the world capital of garlic.
++Mandarina: Castellón's clementines peel themselves, almost.
++Cereza: The Jerte valley has over a million cherry trees, and they all flower within days.
++Calabacín: Goes into the cream soup that every Spanish toddler was raised on.
++Berenjena: Almagro pickles baby ones with a stick of fennel through the middle.
++Higo: "De higos a brevas" means once in a blue moon.
++Kiwi: Galicia and Asturias grow plenty. The bird has nothing to do with it.
++Piña: On pizza it splits families, on Christmas tables it's just dessert.
++Alcachofa: In Spanish it's also what you call the shower head.
++Espinacas: With raisins and pine nuts if you're Catalan, with chickpeas if you're from Seville.
++Aguacate: The coast around Motril and Málaga grows them, thanks to a pocket of tropical weather.
++Judías verdes: With potato and a splash of oil: Monday night dinner since forever.
++Ciruela: Your grandmother had other reasons for offering you one.
++Granada: It's also a city, whose coat of arms has one.
+@bebida|eat|Something you'd order to drink in a Spanish bar|A Valencian cocktail of cava, orange juice, gin and vodka. Painter and barman Constante Gil came up with it at the Café Madrid in 1959, when some regulars asked for something new.
+1: Cerveza|Beer|Caña|Cañas; Vino tinto|Red wine|Tinto|Wine|Vino; Sangría|Sangria; Café con leche|Coffee|White coffee|Café|Latte; Agua|Water|Mineral water|Agua con gas; Coca-Cola|Coke|Cola
+3: Tinto de verano; Café solo|Espresso|Solo|Black coffee; Cortado; Vermut|Vermouth|Vermú; Gin-tonic|Gin and tonic|Gin tonic|Gintonic; Clara|Shandy|Clara con limón; Vino blanco|White wine|Blanco; Zumo de naranja|Orange juice|Juice|Zumo; Fanta|Fanta de naranja|Orange Fanta|Fanta de limón; Sidra|Cider; Cava|Champagne|Sparkling wine; Carajillo; Chupito|Shot|Chupitos; Kas|Kas limón|Kas naranja; Colacao|Cola Cao|Nesquik; Cubata|Rum and coke|Cuba libre|Ron cola; Horchata; Mosto|Grape juice; Rebujito; Aquarius; Nestea|Iced tea|Té frío; Tónica|Tonic|Tonic water|Schweppes; Kalimotxo|Calimocho
+8: Tercio|Botellín|Quinto|Bottle of beer; Doble|Jarra|Pint|Pinta; Cerveza sin alcohol|Sin|Alcohol-free beer|Non-alcoholic beer; Tostada|Dark beer|Cerveza negra; Descafeinado|Decaf|Decaf coffee|Descafeinado de máquina|Descafeinado de sobre; Café con hielo|Iced coffee|Coffee with ice; Café bombón|Bombón|Coffee with condensed milk; Café americano|Americano; Capuchino|Cappuccino; Leche manchada|Manchado; Leche merengada; Chocolate|Hot chocolate|Chocolate caliente; Té|Tea; Manzanilla|Camomile tea|Chamomile; Poleo menta|Mint tea|Poleo; Tila|Lime blossom tea; Rooibos; Té verde|Green tea; Batido|Milkshake|Batido de chocolate; Granizado|Slush|Granizado de limón; Granizado de café; Fino; Oloroso; Jerez|Sherry; Vino de Málaga|Moscatel|Sweet wine|Málaga wine; Pedro Ximénez|PX; Albariño; Ribeiro; Txakoli|Chacolí; Rosado|Rosé|Rose wine; Verdejo; Rioja; Ribera del Duero|Ribera; Copa de cava|Glass of cava; Pacharán|Patxaran; Orujo|Orujo de hierbas|Licor de hierbas; Licor café|Licor de café|Coffee liqueur; Anís|Anís del Mono|Chinchón; Ron|Rum|Ron miel|Honey rum; Whisky|DYC|Whiskey; Ginebra|Gin|Larios; Vodka; Vodka con limón|Vodka lemon; Brandy|Soberano|Veterano|Coñac; Licor 43; Baileys; Tequila; Mojito; Margarita; Daiquiri; Piña colada; Aperol spritz|Spritz; Bitter Kas|Bitter; Trinaranjus|TriNa; La Casera|Gaseosa|Casera; Sprite|7up|Seven up|Lemonade; Pepsi; Red Bull|Energy drink|Monster; Zumo de tomate|Tomato juice; Zumo de piña|Pineapple juice; Zumo de melocotón|Peach juice; Bíter sin alcohol; Leche|Milk|Glass of milk|Vaso de leche; Jägermeister|Jäger
+9: Barraquito; Asiático; Cremaet; Belmonte; Café irlandés|Irish coffee; Trifásico; Café del tiempo; Nube|Sombra|Mitad; Palomita; Sol y sombra; Marianito; Butano; Diablo|Submarino; Cañón|Tubo|Zurito|Penalti|Corto; Radler; Mistela; Vino de naranja|Orange wine; Ponche|Ponche Caballero; Palo; Hierbas ibicencas|Hierbas; Gin de Menorca|Pomada|Gin Xoriguer; Queimada; Ratafía|Ratafia; Resoli; Zurracapote; Zurra|Cuerva; Limonada de León|Limonada; Leche de pantera; Lágrimas de cocodrilo; Cointreau; Amaretto; Peché|Peach schnapps|Licor de melocotón; Licor de manzana|Apple liqueur|Manzana verde|Manzana sin alcohol; Pippermint|Peppermint; Marie Brizard; Aguardiente; Cazalla; Kiwi sin alcohol|Kiwi; Destornillador|Screwdriver; San Francisco; Bloody Mary; Negroni; Martini; Dry martini; Caipiriña|Caipirinha; Gimlet; Moscow mule; Cosmopolitan; Sex on the beach; Long Island; Kombucha; Agua de coco; Agua de Vichy|Vichy Catalán; Gazpacho; Zarzaparrilla|Sarsaparilla; Granadina|Grenadine; Cacaolat; Okey; Bitter lemon; Mirinda; Tab; Appletiser|Manzana con gas|Mosto con sifón; Sifón|Soda|Soda water; Amontillado; Palo cortado; Manzanilla de Sanlúcar; Montilla; Fondillón; Malvasía; Garnacha; Mencía; Godello; Priorat; Jumilla; Toro; Lambrusco; Porto|Port|Oporto; Café con leche de avena|Oat milk coffee|Flat white; Matcha|Matcha latte; Consomé|Broth|Caldo; Vino caliente|Mulled wine
+G: Agua de Valencia
++Cerveza: Ask for a caña and nobody has to discuss sizes. Except in the Basque Country, with its zurito.
++Vino tinto: Often cheaper than the water.
++Sangría: Locals mostly order tinto de verano and leave the jug to the visitors.
++Café con leche: "Relaxing cup of café con leche in Plaza Mayor" was Madrid's Olympic bid in 2013. It lost.
++Agua: "Del grifo", from the tap. Since 2022 bars must offer it free.
++Coca-Cola: A town near Valencia, Aielo de Malferit, says its kola syrup came first.
++Tinto de verano: Red wine and fizzy lemon. A Córdoba innkeeper called Vargas gets the credit.
++Café solo: Drunk standing at the bar in under two minutes.
++Cortado: Espresso "cut" with a little milk. In Catalonia, a tallat.
++Vermut: The word is a drink and also a time of day: Sunday, about one o'clock.
++Gin-tonic: Around 2010 they started arriving with juniper, cucumber and half a garden.
++Clara: With lemon or with gaseosa: the question divides the country in two.
++Vino blanco: Ask for "un blanco" and you'll get whatever the region is proud of.
++Zumo de naranja: That orange-eating machine on the bar, Zummo, was invented in Valencia.
++Fanta: The Spanish orange one has real juice in it. The American one has next to none.
++Sidra: Poured from above the head into a tilted glass, so it breaks and fizzes.
++Cava: The brand Freixenet's bubbles advert was a Christmas event of its own.
++Carajillo: Coffee with a kick. Legend says soldiers in Cuba drank it for courage, "corajillo".
++Chupito: The free one after the bill is how a restaurant says "come back".
++Kas: Born in Vitoria. The lemon one is a hangover institution.
++Colacao: With lumps, please. Nesquik people dissolve, Colacao people believe.
++Cubata: Named after the Cuba libre, now any spirit with any mixer.
++Horchata: Made from tiger nuts. Dunk a fartón in it.
++Mosto: What children and drivers have while everyone else has vermouth.
++Rebujito: Fino with lemon soda: how Seville's April Fair stays on its feet.
++Aquarius: Sold as a sports drink, used as medicine for everything.
++Nestea: What you order on a plastic terrace chair when you're fourteen.
++Tónica: "You haven't tried it enough", said an old Schweppes advert to anyone who pulled a face.
++Kalimotxo: Red wine and cola. The name was born at a 1972 party in Getxo to save bad wine.
+@vino|eat|A Spanish wine, grape or wine region|Grown under black volcanic ash in Lanzarote, each vine sits in its own crater, sheltered from the wind by a small stone wall.
+1: Rioja|La Rioja; Ribera del Duero|Ribera; Cava; Albariño; Tempranillo; Jerez|Sherry; Rueda
+3: Verdejo; Garnacha|Grenache; Penedès|Penedés; Priorat|Priorato; Rías Baixas; Ribeiro; Txakoli|Chacolí|Chacoli; Valdepeñas; Manzanilla|Manzanilla de Sanlúcar; Fino; Moscatel|Muscat; Pedro Ximénez|PX; Toro; Jumilla; Somontano; Navarra; La Mancha; Cariñena; Bierzo|El Bierzo; Vega Sicilia; Marqués de Riscal; Rosado|Rosé; Málaga; Oloroso
+8: Monastrell|Mourvèdre; Mencía; Godello; Macabeo|Viura; Airén; Bobal; Graciano; Mazuelo|Carignan|Samsó; Xarel·lo|Xarello; Parellada; Verdejo de Rueda; Palomino|Palomino fino; Chardonnay; Cabernet Sauvignon|Cabernet; Merlot; Syrah|Shiraz; Sauvignon Blanc; Tinta de Toro; Tinta del país|Tinto fino; Cencibel|Ull de llebre; Malvasía; Utiel-Requena|Requena|Utiel; Alicante; Valencia; Yecla; Bullas; Calatayud; Campo de Borja|Borja; Cigales; Ribeira Sacra; Valdeorras; Monterrei; Montilla-Moriles|Montilla|Moriles; Condado de Huelva; Vinos de Madrid|Madrid; Empordà|Ampurdán|Costa Brava; Terra Alta; Tarragona; Montsant; Alella; Costers del Segre; Conca de Barberà; Binissalem; Tacoronte-Acentejo|Tacoronte; Lanzarote; La Palma; El Hierro; Méntrida; Manchuela; Almansa; Uclés; Arlanza; Arribes|Arribes del Duero; Tierra de León|León; Ribera del Guadiana; Amontillado; Palo cortado; Cream|Pale cream; Fondillón; Tinto de verano|Tinto; Crianza; Reserva; Gran Reserva; Joven|Young wine; Vino de mesa|Table wine; Protos; Pesquera; Pingus; Marqués de Cáceres; Campo Viejo; Faustino; Muga; López de Heredia|Viña Tondonia|Tondonia; CVNE|Cune|Imperial; Ramón Bilbao; Torres|Sangre de Toro|Familia Torres; Codorníu|Codorniu; Freixenet; Tío Pepe|Tio Pepe; La Gitana; La Guita; Don Simón; Protos Roble|Roble; Viña Sol|Viña Esmeralda; Raventós i Blanc|Raventós; Marqués de Murrieta|Murrieta; Matarromera; Emilio Moro; Mauro; Barbadillo|Castillo de San Diego; Mateus; Blanc Pescador
+9: Hondarrabi Zuri|Hondarribi zuri; Treixadura; Loureira|Loureiro; Torrontés; Caíño; Sousón; Brancellao; Albarín; Prieto Picudo; Juan García; Rufete; Bruñal; Moristel; Parraleta; Alcañón; Vidadillo; Garnacha blanca|White Grenache; Garnacha tintorera|Alicante Bouschet; Garnacha peluda; Trepat; Sumoll; Picapoll; Callet; Manto Negro; Prensal|Moll|Premsal; Fogoneu; Gorgollassa; Listán Negro; Listán Blanco; Negramoll; Baboso; Vijariego; Gual; Marmajuelo; Tintilla|Tintilla de Rota; Zalema; Pardina|Cayetana; Albillo|Albillo Real; Malvar; Moravia; Merseguera; Verdil; Forcallat; Mandó; Tempranillo blanco|White tempranillo; Maturana; Tempranillo rosado; Calagraño; Zalamera; Doradilla; Romé; Perruna; Forastera; Verijadiego; Carrasquín; Verdejo negro; Petit Verdot; Pinot Noir; Riesling; Gewürztraminer; Bobal blanca|Tardana; Pajarete; Arabako Txakolina|Txakoli de Álava; Bizkaiko Txakolina; Getariako Txakolina|Getaria; Pla de Bages|Bages; Pla i Llevant; Valles de Benavente; Tierra del Vino de Zamora|Zamora; Sierra de Salamanca; Cangas; Sierras de Málaga|Ronda; Granada; Lebrija; Mondéjar; Ribera del Júcar; Pago de Arínzano|Pago; Dominio de Valdepusa; Finca Élez; Dehesa del Carrizal; Valles de Güímar|Valle de Güímar|Güímar; Valle de la Orotava|La Orotava; Ycoden-Daute-Isora|Ycoden; Abona; La Gomera; Gran Canaria; Vino rancio|Ranci; Mistela; Vino de tea; Clarete|Claret|Ojo de gallo; Supurao; Cosechero|Vino de cosechero; Ancestral|Pét-nat|Natural wine; Corpinnat; Clàssic Penedès; Chivite; Enate; Viñas del Vero; Artadi; Contino; Remelluri; Roda; Alión; Clos Mogador; L'Ermita; Scala Dei; Numanthia; Terras Gauda; Martín Códax; Mar de Frades; Pazo de Señorans; El Coto; Paternina|Banda Azul; Berberana; Viña Albali; Los Llanos; Savin; Elegido; La Ina; Lustau; Osborne; González Byass; Valdespino; Quinta de Couselo; Belondrade; José Pariente; Marqués de Griñón|Griñón; Abadía Retuerta
+G: Malvasía volcánica|Volcanic malvasia
++Rioja: Haro's neighbourhood of wineries grew round the railway station, to load straight onto trains.
++Ribera del Duero: Freezing nights and hot days on a high plateau give it its punch.
++Cava: It was sold as champán until France had a word. Cava, the name, comes from the cellars.
++Albariño: Trained high on granite posts, so Atlantic air dries the grapes. You pick over your head.
++Tempranillo: From "temprano", early: it ripens before the others.
++Jerez: Shakespeare's Falstaff praises it at length, under the name "sack".
++Rueda: The default "white wine, please" in half of Spain's bars.
++Verdejo: Picked at night, so the grapes reach the press cold.
++Garnacha: The French call it Grenache. Aragón would like it known who had it first.
++Penedès: Home of cava, and of the human towers of Vilafranca.
++Priorat: Slate soil so poor that each vine gives barely a bottle. The price notices.
++Rías Baixas: Women run a famously large share of its wineries.
++Ribeiro: Served in white china cups in Galician taverns.
++Txakoli: Poured from a height in Getaria to wake up the bubbles.
++Valdepeñas: The jug wine of old Madrid, brought in by the cartload.
++Manzanilla: Only from Sanlúcar, where the sea air changes the yeast. Not the tea.
++Fino: It ages under a blanket of living yeast called flor.
++Moscatel: A sweet one in the cupboard, "for the visitors", since 1984.
++Pedro Ximénez: Black, thick, made from sun-dried grapes, and wonderful on ice cream.
++Toro: So strong that legend says Columbus carried it, because it survived the trip.
++Jumilla: Monastrell country, some of it on old vines the plague never reached.
++Somontano: "Under the mountain": the Pyrenees do the air conditioning.
++Navarra: Famous for its rosés, and a little tired of only that.
++La Mancha: The largest vineyard region on the planet.
++Cariñena: Its town fountain runs with wine at harvest festival.
++Bierzo: Mencía grapes on slate, along the Camino de Santiago.
++Vega Sicilia: You can't just buy it. There's a waiting list, and people inherit places.
++Marqués de Riscal: Frank Gehry built its hotel. They paid part of the persuasion in 1929 wine.
++Rosado: Navarra and Cigales took it seriously before it was cool.
++Málaga: Sweet, dark, and the fashion in 19th-century Europe before a plague killed the vines.
++Oloroso: It means "fragrant", and it is.
+@helado|eat|An ice cream, or a flavour you'd ask for|Lemony, milky and smelling of cinnamon, it was the drink of the old Madrid terraces before it became an ice cream. In the children's song "Tengo una vaca lechera", a very special cow gives it instead of milk.
+1: Chocolate|Chocolate ice cream; Vainilla|Vanilla; Fresa|Strawberry; Magnum|Mágnum; Cornetto|Cono|Cone; Calippo|Calipo
+3: Turrón|Nougat|Turrón de Jijona; Limón|Lemon; Nata|Cream|Nata con nueces; Frigopie; Twister; Polo|Ice lolly|Popsicle|Lolly; Frigodedo; Stracciatella; Dulce de leche; Maxibon; Pistacho|Pistachio; Menta con chocolate|Mint chocolate|Mint choc chip|Mint|Menta; Ron con pasas|Rum and raisin; Mikolápiz; Drácula|Dracula; Avellana|Hazelnut; Coco|Coconut; Solero; Café|Coffee; Chocolate blanco|White chocolate; Corte|Corte de helado|Ice cream sandwich|Sándwich de nata|Al corte
+8: Mango; Yogur|Yoghurt|Frozen yogurt|Yogurt; Galleta|Cookies|Biscuit|Cookies and cream|Oreo; Nocilla|Nutella; Queso|Cheesecake|Tarta de queso; Leche condensada|Condensed milk; Merengue|Meringue; Naranja|Orange; Plátano|Banana; Tutti frutti|Tutti-frutti; Pitufo|Smurf|Blue ice cream|Chicle azul; Chicle|Bubblegum; Frambuesa|Raspberry; Melón|Melon; Sandía|Watermelon; Piña|Pineapple; Mora|Blackberry|Frutos rojos|Red berries; Caramelo|Caramel|Toffee|Salted caramel; Bombón helado|Bombón; Kinder|Kinder bueno|Huesitos; Ferrero Rocher|Ferrero; After Eight; Almendra|Almond|Almendrado; Nuez|Walnut|Nueces de macadamia|Macadamia; Whisky|Tarta al whisky|Whisky cake; Horchata; Granizado|Granizado de limón|Slush; Tarrina|Tub|Tarrina de chocolate y vainilla; Comtessa|Contessa|Viennetta; Tarta helada|Ice cream cake; Sorbete|Sorbet|Sorbete de limón; Tiramisú; Canela|Cinnamon; Higo|Fig|Higos; Crema catalana; Natillas; Arroz con leche|Rice pudding; Galleta María; Negrito|Dark chocolate|Chocolate negro; Fior di latte|Leche; Capuchino|Cappuccino; Manzana|Apple|Manzana verde|Green apple; Melocotón|Peach; Cereza|Cherry|Amarena; Mandarina|Mandarin; Kiwi; Maracuyá|Passion fruit; Colajet; Popeye; Flash|Flag|Freeze pop|Flashes|Poloflash; Häagen-Dazs|Haagen Dazs; Ben & Jerry's|Ben and Jerry's; Sándy|Sundae|McFlurry|Helado del McDonald's; Capitán Cola|Cola; Lacasitos|Lacasitos ice cream|Smarties; Nogger; Crocanti|Crocante; Super Choc; Mini Milk; Feast
+9: Frigurón; Tiburón|Hombre tiburón; Boomy; Pantera Rosa|Pink Panther; Frigolosina; Kalise|Kalise para todos; Bang Bang; Camy|Camy Jet; Fantasmikos; Pirulo|Pirulo tropical|Mikopete; Blue Moon; Negritón; Choc Bar|Choco bar; Patapalo; Mostachón; Milkybar; Extreme; Epá; Zapp; Pokéball; Tartufo; Cassata; Biscuit glacé|Biscuit; Banana split; Copa Dalky|Copa Danone; Peach Melba|Copa Melba; Mantecado|Mantecado ice cream; Tocino de cielo; Azafrán|Saffron; Aceite de oliva|Olive oil; Tomate|Tomato|Gazpacho; Queso de Cabrales|Cabrales|Blue cheese; Queso Idiazábal; Queso con membrillo|Membrillo; Violeta|Violet|Violetas; Rosa|Rose|Pétalos de rosa; Lavanda|Lavender; Jengibre|Ginger; Albahaca|Basil|Limón y albahaca|Lemon and basil; Hierbabuena|Lima y hierbabuena|Mojito; Té verde|Matcha|Green tea; Aguacate|Avocado; Pistacho de Bronte; Cava|Champagne; Pedro Ximénez|PX|Pasas al PX; Baileys; Gin-tonic|Gin and tonic; Sangría|Tinto de verano; Lima|Lime; Pomelo|Grapefruit; Papaya; Granada|Pomegranate; Uva|Grape; Dátil|Date; Castaña|Chestnut; Calabaza|Pumpkin; Regaliz|Liquorice; Piñones|Pine nuts; Polvorón; Mazapán|Marzipan; Torrija|Torrijas; Gofio; Bienmesabe; Miel|Honey|Miel y romero; Roscón; Churro|Churros; Cacahuete|Peanut|Peanut butter; Speculoos|Lotus; Red velvet; Algodón de azúcar|Candy floss; Sésamo|Black sesame|Sésamo negro; Curry; Marisco|Seafood; Tortilla de patatas; Helado para perros|Dog ice cream; Sin azúcar|Sugar-free; Vegano|Vegan
+G: Leche merengada
++Chocolate: The stain that gave you away, every single time.
++Vainilla: Vanilla ice cream in a glass of cola: a black cow. Try it.
++Fresa: Pink, reliable, and always the last of the three stripes left in the family block.
++Magnum: Launched in 1989. The crack of the chocolate is most of the point.
++Cornetto: The best bite is the last one, with the chocolate plug at the tip.
++Calippo: "Un Calippo y una birra" became a meme overnight, thanks to two girls on a beach.
++Turrón: Eaten in August, so the turrón makers of Jijona have something to do in summer.
++Limón: The one you choose when it's 41 degrees and chocolate is unthinkable.
++Nata: The white stripe. With walnuts, the grown-up order.
++Frigopie: A pink strawberry foot. Nobody has ever explained why, and nobody needs it.
++Twister: You're meant to unwind it with your tongue.
++Polo: Named after a brand, now the word for any ice on a stick.
++Frigodedo: A frozen hand pointing one finger. The 80s were like that.
++Stracciatella: Italian for "little rag", like the egg soup it's named after.
++Dulce de leche: Argentina's gift to the Spanish ice cream counter.
++Maxibon: Half biscuit, half chocolate: which end you started on said something about you.
++Pistacho: If it's bright green, it's mostly colouring. The good one is brownish.
++Menta con chocolate: Half the country calls it toothpaste. The other half orders two scoops.
++Ron con pasas: The "adult" flavour that children tasted once and never forgave.
++Mikolápiz: Shaped like a pencil, and just as sharp once you'd licked it for a while.
++Drácula: Cola ice outside, blood-red strawberry inside, and a tongue to scare your sister.
++Avellana: Italy's favourite, and the quiet star of any good shop.
++Coco: It always leaves one shred between your teeth until dinner.
++Solero: Ice outside, cream inside, 90s all over.
++Café: The one flavour your parents didn't have to share.
++Chocolate blanco: Not technically chocolate, says someone at every counter.
++Corte: A slab cut from the block between two wafers. Order it by thickness.
+@chuche|eat|A sweet or snack from the kiosk|Not a sweet at all but a root. Kids bought sticks of raw liquorice for a few pesetas and chewed them all afternoon, until they looked like an old paintbrush.
+1: Chupa Chups|Lollipop|Chupachups|Lolly; Pipas|Sunflower seeds; Chicles|Chewing gum|Gum|Bubblegum|Chicle; Gominolas|Gummies|Gummy sweets|Jelly sweets; Regaliz|Liquorice|Licorice|Regaliz rojo; Patatas fritas|Crisps|Chips|Potato chips
+3: Gusanitos|Cheetos|Aspitos; Palomitas|Popcorn; Nubes|Marshmallows|Marshmallow|Jamones; Ositos|Gummy bears|Gummy bear|Ositos de gominola; Peta Zetas|Popping candy; Kojak; Caramelos|Boiled sweets|Sweets|Candy|Caramelo; Kikos|Corn nuts|Maíz tostado|Quicos; Lacasitos; Conguitos; Doritos; Boomer; Moras|Moritas|Blackberry sweets|Mora; Ladrillos|Ladrillo|Sour bricks|Pica pica ladrillo; Fresones|Fresas de gominola|Strawberry sweets|Fresas; Coca-Colas|Cola bottles|Botellas de cola|Botellitas de Coca-Cola; Corazones|Heart sweets|Corazones de melocotón|Peach hearts; Kinder Sorpresa|Kinder Surprise|Kinder egg|Huevo Kinder; Bollycao; Phoskitos; Pica-pica|Sherbet|Sour powder; Chicle Cheiw|Cheiw; Risketos; Triskys|3D|3D's
+8: Huevos fritos de gominola|Fried egg sweets|Huevos fritos; Dentaduras|False teeth|Teeth sweets|Dientes; Lenguas|Lengua pica pica|Sour tongues|Sour belts; Besos|Besos de fresa|Kisses; Dedos|Dedos de fresa|Sour fingers; Plátanos de gominola|Banana sweets|Foam bananas|Plátanos; Sandías|Watermelon sweets|Sandías de gominola; Aros|Aros de melocotón|Peach rings|Rings; Gusanos de gominola|Gummy worms|Gummy snakes|Culebras|Serpientes; Tiburones|Gummy sharks|Sharks; Cocodrilos|Crocodiles; Pitufos|Smurf sweets|Gummy smurfs; Ladrillos de fresa|Fresa ácida; Torcidas de regaliz|Regaliz negro|Black liquorice; Bubbaloo; Bang Bang; Trident; Orbit; Halls; Smint; Mentos; Solano; Pez|Pez dispenser; Palotes; Fresquitos|Fresquito; Flash|Flag|Freeze pop|Flashes; Cacahuetes|Peanuts|Panchitos; Frutos secos|Nuts|Revuelto|Mixed nuts; Altramuces|Chochos|Lupin beans; Almendras garrapiñadas|Garrapiñadas|Sugared almonds; Pistachos|Pistachios; Anacardos|Cashews; Garbanzos tostados|Roasted chickpeas|Torraos; Cortezas|Pork rinds|Pork scratchings; Fritos|Fritos Barbacoa|Matutano; Pelotazos; Drakis; Jumpers; Boca Bits|BocaBits; Ruffles; Lay's; Pringles; Cheetos Pandilla|Pandilla; Bugles|Conos; Palitos|Breadsticks|Pretzels|Palitos de pan; KitKat|Kit Kat; Huesitos; Kinder Bueno; Twix; Mars; Snickers; M&M's|M&Ms; Filipinos; Oreo; Donuts|Doughnut; Pantera Rosa; Tigretón; Bony; Bucanero; Crunch; Milkybar; Tokke; Sugus; Skittles; Haribo; Happydent; Algodón de azúcar|Candy floss|Cotton candy; Manzana de caramelo|Toffee apple|Manzana caramelizada; Piruleta|Heart lollipop|Fiesta|Piruletas; Juanolas|Pastillas Juanola; Pastillas de goma|Pastillas de café con leche|Viuda de Solano; Monedas de chocolate|Chocolate coins|Chocolate money; Paraguas de chocolate|Chocolate umbrella|Paragüitas; Caramelos de violeta|Violetas; Piñones|Pine nuts
+9: Pipas Facundo|Facundo; Pipas Tijuana|Tijuana; Pipas G|Grefusa|Pipas Churruca|Churruca; Pipas de calabaza|Pumpkin seeds; Pipas peladas; Cigarrillos de chocolate|Chocolate cigarettes; Cigarrillos de chicle; Collar de caramelo|Candy necklace|Sweet necklace|Collares; Pulsera de caramelo; Silbato|Whistle lolly|Melody Pops|Chupa Chups silbato; Biberones|Baby bottle|Baby bottles; Push Pop; Ring Pop|Anillo de caramelo; Chupete de caramelo|Chupetes; Crash|Chicle Crash; Bazooka; Dunkin; Cosmos; Niña; Clix; Trex; Boomer Kilométrico|Metro de chicle|Kilométrico|Hubba Bubba; Chicle de melón|Melones|Melon gum; Bolas de chicle|Gumballs|Gumball; Chicle de sandía; Lágrimas; Peonzas; Estrellas de mar|Estrellas; Ratones|Gummy mice; Ranas|Gummy frogs; Calaveras; Pizza de gominola|Gummy pizza; Hamburguesa de gominola|Gummy burger; Labios|Lips; Llaves; Cerezas|Cherry sweets; Piñas; Setas|Champiñones; Ataúd|Coffin; Tubos de pica pica|Sherbet straws|Dipper|Dippers; Ovnis|Flying saucers|Platillos volantes|Obleas; Bocadito de nata|Bocaditos; Mikado; Chaskis|Chaskys; Gublins; Cheetos Pelotazos; Foskitos; Chiquilín; Circus; Martínez; Pictolín|Pictolines; Gajos de naranja|Orange slices|Gajos; Caramelos de café|Coffee sweets|Kopiko; Caramelo de eucalipto|Eucalyptus sweets; Caramelos de miel|Honey sweets|Respiral; Respiral de limón; Werther's|Werther's Original; Toffees|Toffee; Pirulí|Pirulí de La Habana|Pirulíes; Bastón de caramelo|Candy cane; Adoquines; Turrón de feria|Nougat; Coco en tiras|Coconut|Coco; Chufas|Tiger nuts; Habas fritas|Fried broad beans; Algarrobas|Carob; Castañas pilongas; Peladillas; Garrapiñadas de cacahuete; Avellanas|Hazelnuts; Pasas|Raisins; Kinder Joy; Huevo de chocolate|Chocolate egg; Chocolate Jungly|Jungly; Nestlé Extrafino; Chimos; Cuétara; Cromos|Stickers; Frigodedo; Drácula; Super Ácido|Super Dragon|Toxic Waste; Gelatinas|Jelly; Chicles de clorofila; Mister Corn; Snatt's; Papadelta|Papa Delta; Triángulos; Churritos; Sfiz
+G: Palo de regaliz|Paloduz|Liquorice root|Palodú|Liquorice stick
++Chupa Chups: Salvador Dalí drew the daisy logo, in 1969, at a café table.
++Pipas: Spain runs on them. A park bench ringed with shells is a map of last night.
++Chicles: "Cheiw Junior" and Boomer taught a generation to blow bubbles in class.
++Gominolas: You choose them yourself with tongs into a paper bag, and pay by weight.
++Regaliz: The red one isn't really liquorice. Everybody prefers it.
++Patatas fritas: The best come from a churrería, in an unmarked bag that turns see-through with oil.
++Gusanitos: They weigh nothing, they're mostly air, and your fingers stay orange until Tuesday.
++Palomitas: The kiosk ones came in a long bag and were always a bit chewy.
++Nubes: "Clouds" is a much better name than marshmallows.
++Ositos: Everyone bites the head off first.
++Peta Zetas: The popping candy is made near Barcelona and sold around the world to fancy chefs.
++Kojak: A round lolly with gum inside, named after the bald TV detective who always had one.
++Caramelos: Thrown by the kilo from floats at the Three Kings parade. Bring an umbrella, upside down.
++Kikos: The loudest snack ever invented. Not for libraries.
++Lacasitos: Zaragoza's answer to Smarties, from the Lacasa chocolate family.
++Conguitos: Chocolate peanuts. Their old cartoon mascot has been widely criticised as racist.
++Doritos: The Tex-Mex ones ended friendships at the bus stop.
++Boomer: The stretchy gum superhero whose adverts ran between every cartoon.
++Moras: Red or black, bumpy, and they glued your teeth together.
++Ladrillos: Sour little bricks that left the roof of your mouth in ruins.
++Fresones: Big, soft, sugar-dusted, and the first to run out.
++Coca-Colas: The sour ones are better, and that's not an opinion.
++Corazones: Two colours, peach flavour, sticky with sugar.
++Kinder Sorpresa: People shook them in the shop to guess the toy. It never worked.
++Bollycao: The stickers inside mattered more than the chocolate.
++Phoskitos: A rolled cake that came with a toy, from the 70s on.
++Pica-pica: Straight on the tongue, then the face.
++Chicle Cheiw: The peseta-a-piece gum with the odd name that nobody could spell.
++Risketos: A child without orange fingers hadn't been to the birthday party.
++Triskys: Puffy little triangles, gone from shops and still mourned.
+@merienda|eat|Something for a Spanish breakfast or merienda|Bilbao's favourite cake: a tartlet under a tall cone of meringue, half dipped in egg yolk, half in chocolate. The story says a baker made it for his daughter Carolina.
+1: Tostada|Toast|Tostadas|Tostada con mantequilla y mermelada; Churros|Churros con chocolate|Porras; Colacao|Cola Cao|Nesquik; Galletas María|Biscuits|Galletas|Cookies|María biscuits; Bocadillo|Sandwich|Bocadillo de chorizo|Bocata; Magdalenas|Magdalena|Fairy cakes; Café con leche|Coffee|Café
+3: Pan con tomate|Tomato toast|Tostada con tomate|Pa amb tomàquet; Zumo de naranja|Orange juice|Juice; Croissant|Cruasán|Croissants; Leche|Milk|Glass of milk; Cereales|Cereal|Corn flakes; Bollycao; Pan con chocolate|Bread and chocolate; Nocilla|Pan con Nocilla|Nutella; Yogur|Yoghurt|Yogurt; Fruta|Fruit; Donut|Donuts|Doughnut; Tostada con aceite|Olive oil toast|Pan con aceite; Napolitana|Pain au chocolat|Napolitana de chocolate; Ensaimada; Bizcocho|Sponge cake|Cake; Sobaos|Sobao; Mermelada|Jam; Palmera de chocolate|Palmera; Batido|Milkshake|Batido de chocolate; Phoskitos; Chocolate caliente|Hot chocolate|Chocolate a la taza; Sándwich mixto|Mixto|Ham and cheese toastie|Sandwich mixto
+8: Jamón|Tostada con jamón|Ham; Tortilla de patatas|Tortilla|Pincho de tortilla; Barrita|Barrita con aceite; Mollete|Mollete de Antequera; Mantequilla|Butter; Tulipán|Margarina|Margarine; Miel|Honey; Plátano|Banana; Manzana|Apple; Mandarina|Mandarin; Pantera Rosa; Tigretón; Bony; Bucanero; Cuerno|Cuernos|Cuerno de chocolate; Caracola|Cinnamon roll; Caña de chocolate|Caña; Suizo|Bollo suizo; Berlina|Jam doughnut|Berlinesa; Galletas Príncipe|Príncipe|Prince biscuits; Galletas Oreo|Oreo; Galletas Chiquilín|Chiquilín; Campurrianas; Digestive|Digestive biscuits|Digestives; Dinosaurus|Dinosaur biscuits; Tosta Rica|TostaRica; Galletas Fontaneda|Fontaneda; Tortas de aceite|Torta de aceite|Inés Rosales; Mantecadas|Mantecadas de Astorga; Rosquillas|Rosquilla; Torrijas|Torrija; Roscón de Reyes|Roscón; Coca|Coca de vidrio; Pan con mantequilla y azúcar|Bread with butter and sugar; Pan con aceite y azúcar|Bread with oil and sugar; Pan con vino y azúcar|Bread with wine and sugar; Paté|Pan con paté|Pâté; Queso|Cheese|Quesitos|Pan con queso; Quesito|El Caserío|Cheese triangle; Membrillo|Queso con membrillo; Fuet|Pan con fuet; Salchichón|Bocadillo de salchichón; Mortadela|Chóped|Bocadillo de mortadela; Atún|Bocadillo de atún|Tuna sandwich; Sobrasada|Pan con sobrasada; Batido de fresa|Cacaolat|Okey|Batido Puleva; Petit Suisse|Petit-Suisse|Danonino; Natillas|Custard; Flan; Arroz con leche|Rice pudding; Kinder Bueno; Huesitos; KitKat; Té|Tea; Infusión|Manzanilla|Camomile tea; Café solo|Espresso|Cortado; Descafeinado|Decaf; Muesli|Granola; Avena|Porridge|Oats|Gachas; Frutos secos|Nuts; Tortitas|Pancakes; Gofre|Waffle; Crepe|Crêpe; Huevos fritos|Fried eggs|Eggs; Huevos revueltos|Scrambled eggs; Beicon|Bacon; Aguacate|Avocado toast|Avocado|Tostada de aguacate; Horchata|Horchata con fartons; Fartons; Pan de molde|Bimbo|Sliced bread; Pan Bimbo con mantequilla; Pan tostado|Biscotes|Biscote; Helado|Ice cream
+9: Zurrapa|Tostada con zurrapa; Manteca colorá|Manteca; Pringá|Mollete con pringá; Migas; Calentitos|Tejeringos|Jeringos; Porra antequerana; Sultanas|Sultana; Conchas; Cristinas|Cristina; Bayonesa; Trenza|Trenza de Almudévar; Farinosas; Coca de llanda; Rosquilletas; Pan quemado|Toña|Panquemado; Bamba|Bamba de nata; Pepito|Pepito de crema|Pepito de chocolate; Xuixo; Melindros|Melindro; Carquinyolis; Bizcochos de soletilla|Soletilla|Ladyfingers|Lady fingers; Bizcochos borrachos|Borracho; Quesada; Pastel de arroz; Bollo de leche|Medias noches|Medianoche|Bollo; Bollo de mantequilla|Butter bun; Rosca|Rosco; Mostachón; Perrunillas; Pestiños; Alfajor; Magdalenas Bella Easo|Bella Easo; Circulitos; Martinas|Martina; Foskitos; Tortas de Alcázar|Torta de Alcázar; Tortas de anís; Picatostes|Picatoste; Sopas de leche|Bread in milk; Gofio|Gofio con leche; Quesadilla herreña; Cuajada; Requesón con miel|Requesón; Leche con miel|Milk and honey; Leche condensada|Condensed milk|Pan con leche condensada; Malta|Eko|Malted drink; Achicoria|Chicory; Poleo; Cola Cao con galletas; Smoothie|Batido de frutas; Zumo de piña|Pineapple juice|Pago; Zumo de melocotón|Peach juice; Mosto; Bífidus|Actimel|Activia; Kéfir; Queso fresco con miel|Queso fresco|Burgos con miel; Fresas con nata|Strawberries and cream|Strawberries; Uvas|Pan con uvas|Grapes; Higos|Pan con higos|Figs; Pan con nueces|Nueces|Walnuts; Bocadillo de tortilla francesa|Tortilla francesa; Bocadillo de jamón york|Jamón york; Bocadillo de foie gras|La Piara; Bocadillo de sardinas|Sardinas; Empanada|Empanadilla; Croquetas; Bikini; Sándwich de Nocilla; Sándwich de Rodilla|Rodilla; Croissant a la plancha|Grilled croissant; Tarta de queso|Cheesecake; Tarta|Birthday cake; Brownie; Muffin; Cookie; Bagel; Granizado; Gazpacho; Aguardiente|Sol y sombra|Orujo; Pepinillos; Aceitunas|Olives; Palomitas|Popcorn; Gusanitos; Patatas fritas|Crisps
+G: Carolina|Carolinas|Carolina de Bilbao
++Tostada: "¿Mantequilla y mermelada o tomate?" is the real first question of the day.
++*Churros: On New Year's morning the queue outside the churrería is mostly in evening dress.
++*Colacao: The jingle "Yo soy aquel negrito" played on the radio in the 50s and has aged badly.
++Galletas María: Baked in London in 1874 for a Russian duchess's wedding, then adopted by Spain for good.
++Bocadillo: Wrapped in foil, eaten in the park, traded on the swings.
++*Magdalenas: Proust's was French. Yours came in a bag of twelve.
++Café con leche: Dipping things in it is not bad manners. It's the method.
++Pan con tomate: Rubbed or grated tells people which side of the map you're from.
++*Zumo de naranja: "Drink it now or the vitamins escape", said every mother. They don't, really.
++Croissant: Grilled flat with butter and jam in a Spanish café. The French have forgiven it, just.
++*Leche: The skin on top of boiled milk has traumatised millions.
++Cereales: They arrived with the 80s, and with them the plastic toy.
++*Bollycao: Soft bun, thin line of chocolate, sticker with a superhero or a "Toi".
++Pan con chocolate: Two squares in half a loaf. The snack before snacks had brands.
++Nocilla: "Leche, cacao, avellanas y azúcar": you just sang it.
++Yogur: Danone was founded in Barcelona in 1919, and yoghurt was first sold in pharmacies.
++Fruta: The healthy option, announced by your mother after you'd seen the biscuits.
++*Donut: "Anda, los donuts!" says the boy who remembered his folder instead.
++Tostada con aceite: Half of southern Spain starts the day with olive oil on bread. Doctors approve.
++*Napolitana: Chocolate or cream, and you only find out when you bite.
++*Ensaimada: In Mallorca you dunk it in hot chocolate.
++Bizcocho: One yoghurt pot of oil, two of sugar, three of flour. The pot does the measuring.
++Sobaos: From the Pas valley in Cantabria: butter, basically, holding hands with a cake.
++Mermelada: The little hotel packets always end up in someone's handbag.
++Palmera de chocolate: Bigger than the child eating it.
++Batido: Cacaolat, from Barcelona, has been selling chocolate milk since the 1930s.
++*Phoskitos: "Regalos y pastelitos", presents and little cakes. That was the whole pitch.
++*Chocolate caliente: Thick enough to hold up the churro, or it isn't chocolate.
++Sándwich mixto: In Catalonia, order a "bikini". It's named after a Barcelona dance hall.
+@super|eat|Something you'd buy in a Spanish supermarket|A block of pressed indigo-blue powder your grandmother dissolved in the washing to make sheets look whiter. Some shops still stock it.
+1: Pan|Bread|Barra de pan|Loaf; Leche|Milk; Huevos|Eggs|Egg; Aceite de oliva|Olive oil|Aceite|Oil; Jamón|Ham|Jamón serrano; Papel higiénico|Toilet paper|Toilet roll; Tomate|Tomatoes|Tomato
+3: Queso|Cheese; Agua|Water|Bottled water; Cerveza|Beer; Yogur|Yoghurt|Yogurt|Yogures; Arroz|Rice; Pasta|Macarrones|Spaghetti|Espaguetis; Pollo|Chicken; Gazpacho|Gazpacho en brik; Tortilla envasada|Tortilla de patatas|Tortilla; Tomate frito|Fried tomato sauce|Tomato sauce; Café|Coffee; Colacao|Cola Cao; Atún en lata|Tuna|Tinned tuna|Atún; Patatas|Potatoes; Plátanos|Bananas|Plátano; Vino|Wine; Pizza|Frozen pizza|Pizza congelada; Aceitunas|Olives; Galletas|Biscuits|Cookies; Detergente|Washing powder|Detergent; Lentejas|Lentils|Lentejas de bote; Bolsas|Carrier bag|Shopping bag|Bolsa; Croquetas congeladas|Croquetas|Frozen croquettes|Croquettes; Lejía|Bleach; Champú|Shampoo; Naranjas|Oranges; Turrón
+8: Garbanzos|Chickpeas|Garbanzos de bote; Chorizo; Fuet; Salchichas|Sausages|Frankfurters; Hummus; Mantequilla|Butter|Margarina|Margarine; Azúcar|Sugar; Sal|Salt; Harina|Flour; Vinagre|Vinegar; Miel|Honey; Mermelada|Jam; Nocilla|Nutella; Cereales|Cereal; Chocolate|Chocolate bar|Chocolate Valor; Coca-Cola|Coke; Casera|La Casera|Gaseosa; Zumo|Juice|Zumo de naranja; Mayonesa|Mayonnaise|Mahonesa; Ketchup; Mostaza|Mustard; Caldo en brik|Caldo|Stock|Broth|Caldo Aneto; Avecrem|Stock cubes|Pastillas de caldo|Stock cube; Pan de molde|Sliced bread|Bimbo; Picos|Picos de pan|Breadsticks|Regañás|Regañá; Mejillones en escabeche|Mejillones|Mussels|Tinned mussels; Sardinas en lata|Sardines|Sardinas; Anchoas|Anchovies; Espárragos|Asparagus|White asparagus; Pimientos del piquillo|Piquillo peppers|Pimientos; Pimentón|Paprika; Azafrán|Saffron|Colorante; Patatas fritas|Crisps|Chips; Pipas|Sunflower seeds; Fabada Litoral|Fabada|Tinned fabada; Lechuga|Lettuce|Salad|Ensalada de bolsa; Cebollas|Onions|Onion; Ajos|Garlic; Zanahorias|Carrots; Limones|Lemons; Manzanas|Apples; Sandía|Watermelon; Merluza|Hake|Fish|Pescado; Gambas|Prawns|Gambas congeladas; Palitos de merluza|Fish fingers|Varitas de merluza; Ternera|Beef|Carne picada|Mince|Meat|Carne; Lomo|Pork|Cerdo; Hamburguesas|Burgers; Pechuga de pavo|Turkey|Pavo; Helado|Ice cream; Flan|Flanes; Natillas|Custard; Fregona|Mop; Cubo|Bucket; Estropajo|Scourer|Scouring pad|Fairy|Washing-up liquid; Papel de aluminio|Foil|Papel Albal|Albal; Papel de cocina|Kitchen roll|Paper towels; Servilletas|Napkins; Gel de ducha|Shower gel|Soap|Jabón; Pasta de dientes|Toothpaste; Desodorante|Deodorant; Pañales|Nappies|Diapers; Comida para gatos|Cat food; Comida para perros|Dog food; Suavizante|Fabric softener; Bolsas de basura|Bin bags|Rubbish bags; Compresas|Sanitary pads|Tampones|Tampons; Crema solar|Sun cream|Sunscreen; Colonia|Cologne|Nenuco; Vermut|Vermouth; Cava|Champagne; Ron|Rum|Gin|Ginebra; Horchata; Salmorejo; Empanada|Empanadillas; Masa de empanadillas|Obleas|Empanadilla wrappers; Migas; Surimi|Crab sticks|Palitos de cangrejo; Pollo asado|Roast chicken|Rotisserie chicken; Sushi
+9: Gulas|La Gula del Norte; Ensaladilla congelada|Ensaladilla rusa|Frozen vegetables|Verdura congelada; Sofrito; Alioli; Mojo|Mojo picón; Gofio; Membrillo|Quince paste; Leche condensada|Condensed milk|La Lechera; Leche evaporada|Evaporated milk|Ideal; Cuajada; Sidra|Cider; Tinto de verano|Don Simón; Sangría|Sangria; Maizena|Cornflour|Cornstarch; Levadura|Yeast|Baking powder|Levadura Royal; Pan rallado|Breadcrumbs; Pan duro; Especias|Spices; Orégano|Oregano; Canela|Cinnamon; Laurel|Bay leaves; Edulcorante|Sweetener|Sacarina|Saccharin; Manzanilla|Camomile tea|Tea|Té; Altramuces|Lupin beans; Encurtidos|Pickles|Pepinillos|Gherkins; Cebolletas en vinagre|Cocktail onions; Berberechos|Cockles; Almejas|Clams; Caballa|Mackerel; Melva; Navajas; Calamares en su tinta|Calamares; Bacalao|Salt cod; Callos|Callos en lata; Morcilla; Cecina; Sobrasada; Paté|Pâté|La Piara; Chóped|Mortadela; Fideos|Fideos para sopa|Noodles; Canelones|Placas de canelones|Cannelloni; Lasaña|Lasagne; Judías verdes|Green beans; Alubias|Beans|White beans; Maíz|Sweetcorn; Champiñones|Mushrooms; Pepino|Cucumber; Calabacín|Courgette; Berenjena|Aubergine; Aguacate|Avocado; Perejil|Parsley; Tofu; Bebida de avena|Oat milk|Leche de avena|Soy milk|Leche de soja; Petit Suisse; Actimel; Kéfir; Quesitos|Cheese triangles; Tranchetes|Cheese slices|Lonchas; Nata|Cream; Hielo|Ice|Bolsa de hielo; Bayeta|Cloth; Escoba|Broom; Recogedor|Dustpan; Guantes|Rubber gloves; Limpiacristales|Cristasol|Glass cleaner; Fregasuelos|Floor cleaner|Don Limpio|Mr Proper; Cillit Bang|KH-7; Ambientador|Air freshener; Insecticida|Fly spray|Raid|Cucal; Velas|Candles|Vela de cumpleaños; Pilas|Batteries; Bombilla|Light bulb; Cerillas|Matches; Pinzas|Clothes pegs|Pegs; Palillos|Toothpicks; Tupper|Tupperware; Cuchillas|Razors; Laca|Hairspray|Laca Nelly; Tinte|Hair dye; Crema Nivea|Nivea; Algodón|Cotton wool; Preservativos|Condoms; Pañuelos|Tissues|Kleenex; Toallitas|Wet wipes|Wipes; Tierra para gatos|Cat litter|Arena para gatos; Flores|Flowers; Carbón|Charcoal|Barbecue coal; Lotería|Lottery ticket; Cesta de Navidad|Christmas hamper; Polvorones; Roscón
+G: Azulete|Laundry blue|Bluing
++Yogur: One shelf for plain, forty metres for everything else.
++Pan: Bought daily, and the end gets eaten before you reach home. That's a tradition, not theft.
++Leche: Spain mostly buys long-life milk in cartons. Visitors look for the fridge in vain.
++Huevos: Sold on a normal shelf, not in the fridge, which alarms Americans.
++*Aceite de oliva: Prices got so high in 2023 that shops put security tags on the bottles.
++Jamón: You take a number, and you wait, and you say "lonchas finitas".
++Papel higiénico: In March 2020 it was worth more than gold.
++Queso: "Is there one open?" is the correct question at the counter.
++Agua: In Barcelona and on the coast, people carry home whole towers of it.
++Cerveza: Which brand is on the shelf tells you exactly where in Spain you are.
++Arroz: The packet of bomba costs triple, and you only bring it out for visitors.
++Pasta: Macaroni with chorizo is a perfectly serious Spanish dish.
++Pollo: "Cut up for stew or for frying?" You'd better have an answer.
++Gazpacho: The carton kind. In summer it has its own fridge, its own aisle, and its own fans.
++Tortilla envasada: With onion or without: even the plastic-wrapped one makes you choose.
++Tomate frito: The orange brick behind most childhood dinners in Spain.
++Café: "Torrefacto", roasted with sugar, is a Spanish habit left over from hard times.
++Atún en lata: Always a pack of three. Nobody has ever bought one.
++Patatas: Old, new, for frying, for boiling. The label is a personality test.
++Plátanos: Speckled ones are from the Canaries. Smooth ones are bananas, and there's a difference.
++Vino: There are perfectly decent bottles for three euros, and this ruins you for living abroad.
++Pizza: Casa Tarradellas made the chilled one a Sunday night institution.
++Aceitunas: Stuffed with anchovy. La Española's jingle says there's no other like it.
++Galletas: "Tosta Rica", with drawings baked on, so breakfast could take forty minutes.
++Detergente: In the 80s the drum itself became storage for Lego.
++Lentejas: In jars, ready in four minutes, and never mentioned to your mother.
++Bolsas: Every kitchen has a bag full of bags.
++Croquetas congeladas: Fine. But don't say it in front of your grandmother.
++Lejía: The smell of a clean Spanish landing on a Saturday morning.
++Champú: The family size, and everyone uses the same one.
++Naranjas: The five-kilo net that cuts your fingers on the way home.
++Turrón: It appears in October, and every year someone complains that it's too early.
+@cadena|eat|A shop, supermarket or restaurant chain in Spain|The department store that taught Spain to shop in the sales. For fifty years it fought El Corte Inglés, often from across the street, until its rival bought it in 1995.
+1: El Corte Inglés|Corte Inglés; Mercadona; Zara; Carrefour; Telepizza; McDonald's|McDonalds; Lidl
+3: Dia|Día; Eroski; Mango; Burger King; 100 Montaditos|Cien Montaditos; Decathlon; Ikea; Bershka; Pull&Bear|Pull and Bear; Stradivarius; Alcampo; Vips|VIPS; Aldi; Media Markt|MediaMarkt; Leroy Merlin; Consum; Hipercor; Primark; Massimo Dutti; Bon Preu|Bonpreu; Foster's Hollywood|Fosters Hollywood; Starbucks; KFC; Goiko|Goiko Grill; Druni; Ahorramás|Ahorramas
+8: Desigual; Oysho; Zara Home; Lefties; Cortefiel; Springfield; Women'secret|Womensecret; Camper; Tous; Pepe Jeans; Bimba y Lola; Adolfo Domínguez; Caprabo; Gadis; Froiz; Supersol; Hiperdino|HiperDino; Condis; BM|BM Supermercados; Lupa; Alimerka; El Árbol; Simply; Sánchez Romero; Costco; Coviran|Covirán; Spar; La Sirena; Rodilla; La Sureña; Ginos; La Tagliatella|Tagliatella; Tommy Mel's; Lizarran; Pans & Company|Pans and Company|Pans; Bocatta|Bocata; Domino's|Dominos|Domino's Pizza; Pizza Hut; Papa John's; Popeyes; Subway; Taco Bell; Five Guys; Udon; Wok to Walk; Dunkin|Dunkin Coffee|Dunkin' Donuts; Granier; Santagloria; Llaollao|Llao llao; Smöoy|Smooy; Casa del Libro; Fnac; Re-Read; Game; Worten; Phone House|The Phone House; Toys R Us|Toys "R" Us; Juguettos; Imaginarium; Drim; Dideco; Abacus; Sprinter; Forum Sport; JD Sports; H&M; C&A; Parfois; Misako; Bijou Brigitte; Claire's; Sfera; Kiabi; Primor; Sephora; Douglas; Marionnaud; Rituals; Equivalenza; Clarel; Tiger|Flying Tiger; Muy Mucho; Ale-Hop|Ale Hop; Casa; Maisons du Monde; Conforama; Bricomart|Obramat; AKI; Brico Dépôt|Bricodepot; Norauto; Midas; Feu Vert; Opticalia; General Óptica; Alain Afflelou|Afflelou; Multiópticas; Specsavers|Vision Lab; Vitaldent; Repsol; Cepsa; Supercor; Opencor|OpenCor; Natura; Kiko|Kiko Milano; Merkamueble; Merkal; Marypaz; Calzedonia; Intimissimi; Tezenis; Punto Roma; Scalpers; El Ganso; Silbon; Hawkers; Uniqlo; Levi's; Benetton; Tedi; Action; Kik
+9: Simago; SEPU|Sepu; Continente; Pryca; Mamut; Jumbo; Sabeco; Champion; Plus; Hipertrébol; Superdiplo; Vivó|Vivo; Digsa; Consumalia; Masymas|Mas y Mas; Mas|Supermercados MAS; Family Cash; Dani; Charter; La Plaza de DIA|La Plaza; Unide; Hiber; Hiperusera; Uvesco; Super Amara; Plusfresc; Esclat; Ametller Origen|Ametller; Veritas; Sorli|Sorli Discau; El Jamón|Supermercados El Jamón; Piedra; Cash Fresh; Tu Trébol; Más y Más; Eurospar; Vegalsa|Autoservicios Familia; Semark; Simply Market; E.Leclerc|Leclerc; Makro; Rey|Muebles Rey; Tien 21; Expert; Miró; Saturn; Darty; Menaje del Hogar; Urende; Beep; PC Box; PcComponentes; Blockbuster; Crisol; Madrid Rock; Discoplay; Círculo de Lectores; Bob's; Wendy's; Nostrum; Fresc Co|Fresc Co buffet; Vienna|Viena; Il Caffè di Roma; Jamaica|Café Jamaica; Café & Té|Café y Té; Farggi; Häagen-Dazs; Canel Rolls; Cañas y Tapas; Gambrinus; Cervecería La Sureña; Muerde la Pasta; La Mafia|La Mafia se sienta a la mesa; Mex & Co; Cantina Mariachi; Tony Roma's; Ribs; Hard Rock Cafe; Taberna del Volapié|Volapié; TGB|The Good Burger; Pizza Móvil|Pizzamóvil; Pizza Jardín; Pomodoro; Sushita; Sushi Shop; Honest Greens; Manolo Bakes; La Mallorquina|Mallorca; Panaria; Loewe; Pronovias; Roberto Verino; Purificación García; Lola Casademunt; Brownie; Nícoli; Mayoral; Gocco; Tutto Piccolo; Chicco; Prénatal|Prenatal; Joma; Base; Intersport; Décimas; Trucco; Blanco|Suiteblanco; Don Algodón; Coronel Tapiocca|Coronel Tapioca; Amichi; Charanga; Tino González; Pikolinos; Hoss Intropia; Uterqüe; Kiddy's Class; Casa Tarradellas; Flunch
+G: Galerías Preciados
++El Corte Inglés: "Ya es primavera en El Corte Inglés" is how Spain knows spring has started.
++Mercadona: A 2024 rumour said shoppers flirt there from 7 to 8 pm with a pineapple upside down in the trolley.
++Zara: Began in A Coruña in 1975. It was going to be called Zorba, but a bar had the name.
++Carrefour: Formed here from Pryca and Continente, which your parents may still call it.
++Telepizza: "El secreto está en la masa." The secret is in the dough.
++McDonald's: Spain's first opened in 1981, on Madrid's Gran Vía.
++Lidl: The middle aisle: you go for milk and come home with a welding mask.
++Dia: Short for "distribuidora internacional de alimentación", though it reads as "day".
++Eroski: Basque and a workers' cooperative, part of the Mondragón group.
++Mango: Two brothers from Istanbul opened the first shop in Barcelona in 1984.
++Burger King: Its first restaurant in Europe opened in Madrid, in 1975.
++100 Montaditos: You tick your order on paper with a pencil. Sundays and Wednesdays were the cheap days.
++Decathlon: Sunday morning sport, consisting mostly of walking around inside it.
++Ikea: The first ones came in 1996. Relationships have never been the same.
++Bershka: Aimed at teenagers, and at your ears.
++Pull&Bear: Also Inditex, like most of the shops in the same street.
++Stradivarius: A Barcelona family brand that Inditex bought in 1999.
++Alcampo: French Auchan, disguised as "to the countryside".
++Vips: Where Madrid went for pancakes and a magazine at 2 a.m.
++Aldi: Not the same as Lidl, as someone will explain to you.
++Media Markt: "Yo no soy tonto", I'm not stupid, was the slogan.
++Leroy Merlin: Where dads go to feel something.
++Consum: A Valencian cooperative, strong all down the Mediterranean.
++Hipercor: El Corte Inglés for people with a car.
++Primark: Its Gran Vía store in Madrid opened in 2015 with queues round the block.
++Massimo Dutti: Not Italian. Not a person either. It's from Barcelona.
++Bon Preu: "Good price" in Catalan, founded in Osona.
++Foster's Hollywood: Sounds Californian. It was founded in Madrid in 1971.
++Starbucks: Spain resisted until 2002, having coffee already.
++KFC: The social media account became more famous than the chicken.
++Goiko: A Venezuelan doctor started it in Madrid with his grandmother's advice.
++Druni: From a small Valencian drugstore to perfume in every shopping street.
++Ahorramás: "Save more": a Madrid neighbourhood supermarket through and through.

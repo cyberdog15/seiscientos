@@ -1,0 +1,167 @@
+@costa|place|A seaside town or city|The last town before France, with a railway station bigger than anything around it. Spanish and French tracks didn't match, so everyone had to get off and change trains.
+1: Barcelona; Valencia; Málaga; Cádiz; San Sebastián|Donostia; Benidorm; Alicante|Alacant; Marbella
+3: Santander; Gijón|Xixón; A Coruña|La Coruña; Vigo; Almería; Huelva; Tarragona; Torremolinos; Sitges; Salou; Nerja; Fuengirola; Gandía|Gandia; Dénia|Denia; Jávea|Xàbia; Cadaqués; Peñíscola|Peníscola; Tarifa; Conil|Conil de la Frontera; Chipiona; Torrevieja; Cartagena; Palma|Palma de Mallorca; Ibiza|Eivissa; Lloret de Mar|Lloret; Altea; Calpe|Calp; Melilla; Ceuta; Las Palmas
+8: Algeciras; La Línea|La Línea de la Concepción; San Fernando; Puerto Real; El Puerto de Santa María|El Puerto; Rota; Sanlúcar de Barrameda|Sanlúcar; Barbate; Zahara de los Atunes|Zahara; Isla Cristina; Ayamonte; Lepe; Punta Umbría; Matalascañas; Mazagón; Estepona; Manilva; Benalmádena; Rincón de la Victoria; Torre del Mar; Torrox; Almuñécar; Salobreña; Motril; Adra; Roquetas de Mar|Roquetas; Carboneras; Mojácar; Garrucha; Vera; Águilas; Mazarrón; La Manga; San Javier; San Pedro del Pinatar; Los Alcázares; Santa Pola; Guardamar|Guardamar del Segura; El Campello; Villajoyosa; Moraira|Teulada-Moraira; Oliva; Cullera; Sagunto; Canet; Burriana; Castellón|Castelló; Benicàssim|Benicasim; Oropesa del Mar|Oropesa; Vinaròs|Vinaroz; Benicarló; Alcossebre; Sant Carles de la Ràpita; L'Ametlla de Mar; Cambrils; Torredembarra; Calafell; Vilanova i la Geltrú|Vilanova; Castelldefels; Badalona; Mataró; Arenys de Mar; Calella; Blanes; Tossa de Mar|Tossa; Sant Feliu de Guíxols; Platja d'Aro; Palamós; Begur; L'Estartit; L'Escala; Roses; Llançà; Hondarribia; Zarautz; Getaria; Zumaia; Deba; Mutriku; Ondarroa; Lekeitio; Bermeo; Mundaka; Plentzia; Getxo; Castro Urdiales; Laredo; Santoña; Noja; Suances; Comillas; San Vicente de la Barquera; Llanes; Ribadesella; Lastres; Villaviciosa; Avilés; Cudillero; Luarca; Navia; Ribadeo; Foz; Viveiro; Ferrol; Betanzos; Malpica; Camariñas; Fisterra|Finisterre; Noia; Ribeira; Cambados; O Grove; Sanxenxo; Combarro; Marín; Bueu; Cangas; Baiona; A Guarda; Pontevedra; Alcúdia; Pollença; Cala Millor; Magaluf; Sóller; Maó|Mahón; Ciutadella|Ciudadela; Sant Antoni|San Antonio; Santa Eulalia; Arrecife; Puerto del Rosario; Corralejo; Morro Jable; Maspalomas; Mogán|Puerto de Mogán; Santa Cruz de Tenerife; Puerto de la Cruz; Los Cristianos; Santa Cruz de La Palma
+9: Sotogrande; Palmones; San Roque; San Pedro de Alcántara; Sabinillas; Guadalmar; Caleta de Vélez; Algarrobo Costa; La Herradura; Torrenueva; Calahonda; La Rábita; Balerma; Balanegra; Almerimar; Aguadulce; San José; La Isleta del Moro; Las Negras; Agua Amarga; Villaricos; Palomares; San Juan de los Terreros; Portmán; Cabo de Palos; Lo Pagán; Pilar de la Horadada; Tabarca; Els Poblets; El Perelló; El Saler; Alboraya; Puçol; Nules; Moncofa; Almenara; Torreblanca; Alcanar|Les Cases d'Alcanar; Deltebre; L'Ampolla; Miami Platja; L'Hospitalet de l'Infant; Mont-roig; Altafulla; Roda de Berà|Roda de Barà; El Vendrell; Cubelles; Gavà; Viladecans; Montgat; El Masnou; Premià de Mar; Vilassar de Mar; Canet de Mar; Sant Pol de Mar; Pineda de Mar; Malgrat de Mar; Santa Susanna; S'Agaró; Calonge; Calella de Palafrugell; Llafranc; Tamariu; Empuriabrava; El Port de la Selva; Colera; Orio; Pasaia|Pasajes; Elantxobe; Ea; Bakio; Gorliz; Sopela; Santurtzi|Santurce; Zierbena|Ciérvana; Oriñón; Islares; Isla; Ajo; Somo; Pedreña; Miengo; Cóbreces; Unquera; Colombres; Celorio; Nueva; Tazones; Candás; Luanco; Salinas; San Juan de la Arena; Cadavedo; Puerto de Vega; Ortiguera; Viavélez; Tapia de Casariego; Castropol; Rinlo; Burela; San Cibrao; O Barqueiro; O Vicedo; Espasante; Ortigueira; Cariño; Cedeira; Valdoviño; Ares; Mugardos; Pontedeume; Miño; Sada; Arteixo; Caión; Corme; Laxe; Camelle; Muxía; Cee; Corcubión; Ézaro; Carnota; Muros; Portosín; Porto do Son; Corrubedo; Aguiño; A Pobra do Caramiñal; Boiro; Rianxo; Catoira; Carril; Vilagarcía|Vilagarcía de Arousa; A Illa; Portonovo; Moaña; Redondela; Nigrán; Oia; Port d'Andratx|Andratx; Estellencs; Banyalbufar; Portocolom; Cala d'Or; Cala Figuera; Santanyí; Can Picafort; Colònia de Sant Jordi; Fornells; Es Castell; Portinatx; Sant Josep; La Savina; Playa Blanca; Puerto del Carmen; Costa Teguise; Orzola; Caleta de Sebo; El Cotillo; Gran Tarajal; Agaete; Arinaga; Arguineguín; Candelaria; Garachico; Los Gigantes; El Médano; San Sebastián de La Gomera; Valle Gran Rey; Tazacorte; La Restinga
+G: Portbou|Port Bou
++Barcelona: Until the Olympics, trains and warehouses stood between the city and its own beach.
++Valencia: The America's Cup came to its harbour in 2007. Switzerland defended it.
++Málaga: Every August its fair lasts nine days, and its people about six.
++Cádiz: The people are called gaditanos, from Gadir, the Phoenician name.
++San Sebastián: Its bay is shaped like a shell, so the beach is called just that.
++Benidorm: A fishing village in 1950, now a forest of towers with two perfect beaches.
++Alicante: Its bonfires in June burn sculptures as big as houses.
++Marbella: A prince named Hohenlohe ran out of petrol there, liked it, and stayed.
++Santander: Fire destroyed the old centre in 1941. The wind was over 100 km/h.
++Gijón: You pour your cider from height, and drink it before it goes flat.
++A Coruña: Its glass balconies shine so much it's called the Crystal City.
++Vigo: Its Christmas lights are so many that its mayor compares them with New York's.
++Almería: John Lennon wrote "Strawberry Fields Forever" while filming here.
++Huelva: Home of Spain's oldest football club, started by the British from the copper mines.
++Tarragona: Capital of half of Roman Spain, with a circus under its shops.
++Torremolinos: In the 60s it was the most modern place in Spain, miniskirts and all.
++Sitges: Its fantasy film festival fills it with zombies every October.
++Salou: Where Catalonia's school trips and northern Europe's teenagers meet.
++Nerja: Five boys out looking for bats found its giant cave in 1959.
++Fuengirola: Finland's southernmost town, they joke: thousands of Finns live there.
++Gandía: The Borgias came from here. So did fideuá.
++Dénia: You can take a ferry to Ibiza, or stay and eat red prawns.
++Jávea: It gets the first sun on the mainland.
++Cadaqués: For centuries the easy way in was by sea, so it had more to do with Italy than with Girona.
++Peñíscola: In "El Cid", film-makers built fake walls to hide the 20th century.
++Tarifa: People say "tariff" comes from its name. Linguists shake their heads.
++Conil: Its almadraba nets catch tuna on their way to the Mediterranean.
++Chipiona: Rocío Jurado's town, with Spain's tallest lighthouse.
++Torrevieja: Pink lagoon, salt mountains, and the prize of every 80s TV show: a flat there.
++Cartagena: Hannibal's city. It once declared itself independent, in 1873, and even had coins.
++Palma: Miró, Robert Graves and the royal family all chose it.
++Ibiza: The hippies came first, then the DJs, then the prices.
++Lloret de Mar: Its people got rich in Cuba long before the package tours.
++Altea: Painters moved in for the light.
++Calpe: The rock beside it is 332 metres tall and has a tunnel through it.
++Melilla: The second city of Spanish modernisme, after Barcelona.
++Ceuta: You can see two continents and two seas from one hill.
++Las Palmas: Its carnival picks a drag queen every year, on platforms you wouldn't believe.
+@camino|place|Something you'd find on the Camino de Santiago|At the Irache winery in Navarra there's a tap in the wall for pilgrims. One gives water. The other gives free red wine.
+1: Pilgrim|Peregrino|Pilgrims|Peregrinos; Concha|Scallop shell|Shell|Vieira; Flecha amarilla|Yellow arrow|Yellow arrows|Arrows; Albergue|Hostel|Hostels|Refugio; Mochila|Backpack|Rucksack; Ampollas|Blisters|Blister; Catedral de Santiago|Santiago Cathedral|Cathedral|Catedral
+3: Bastón|Walking stick|Stick|Bordón|Bastones|Poles; Botas|Boots|Hiking boots|Walking boots; Credencial|Pilgrim passport|Credential|Sellos|Stamps; Compostela|Certificate; Litera|Bunk bed|Bunk beds|Bunks; Ronquidos|Snoring|Snorers; Menú del peregrino|Pilgrim menu|Menú; Cruz de Ferro|Cruz de Hierro|Iron cross; Roncesvalles; Iglesia|Church|Churches; Pulpo|Octopus; Bicicleta|Bike|Cyclist|Bicigrino; O Cebreiro|Cebreiro; Puente|Bridge|Puente la Reina; Lluvia|Rain; Monte do Gozo; Vino|Wine; Sarria; Barro|Mud; Tiritas|Plasters|Compeed; Botafumeiro; Calabaza|Gourd; Tarta de Santiago; Saint-Jean-Pied-de-Port|Saint Jean; Finisterre|Fisterra; Mojón|Milestone|Kilometre marker
+8: Burgos; León; Pamplona; Logroño; Astorga; Ponferrada; Santo Domingo de la Calzada; Nájera; Estella; Portomarín; Palas de Rei; Arzúa; Melide; Villafranca del Bierzo; Frómista; Carrión de los Condes; Sahagún; Molinaseca; Rabanal del Camino|Rabanal; Hospital de Órbigo; Los Arcos; Zubiri; Triacastela; Samos; Castrojeriz; Alto del Perdón; Zapatillas|Trainers|Chanclas|Flip-flops; Calcetines|Socks; Chubasquero|Poncho|Raincoat; Sombrero|Hat|Cap; Crema solar|Sun cream|Sunscreen; Cantimplora|Water bottle|Bottle; Agua|Water; Fuente|Fountain|Water fountain; Saco de dormir|Sleeping bag; Tendedero|Washing line|Laundry|Colada; Linterna|Torch|Head torch; Tapones|Earplugs; Vaselina|Vaseline; Aguja e hilo|Needle and thread; Ibuprofeno|Ibuprofen|Painkillers; Tendinitis; Agujetas|Sore legs|Tired feet; Rodillera|Knee support; Podólogo|Foot doctor; Mapa|Map|App; Guía|Guidebook; Diario|Diary; Móvil|Phone; Dinero|Coins|Donativo|Donation; Hospitalero|Hospitalera; Tortilla|Tortilla de patatas; Bocadillo|Sandwich; Café con leche|Coffee; Caldo gallego|Galician broth; Queso|Cheese; Empanada; Chocolate; Fruta|Fruit|Plátano|Banana; Bar|Café; Hotel|Parador; Horario de misa|Misa del peregrino|Pilgrims' mass|Mass; Cura|Priest; Monasterio|Monastery; Ermita|Hermitage|Chapel; Crucero|Cruceiro|Stone cross; Cementerio|Cemetery; Campo de trigo|Wheat fields|Wheat; Viñedos|Vineyards|Viñas; Meseta; Bosque|Forest|Eucalipto|Eucalyptus|Robles|Oak trees; Montaña|Mountains|Hills|Cuesta|Pirineos; Río|River; Carretera|Road; Vacas|Cows|Cow; Ovejas|Sheep; Perro|Dog; Burro|Donkey; Caballo|Horse; Gallo|Rooster|Gallina|Hen; Cigüeña|Stork|Storks; Moscas|Flies; Chinches|Bedbugs|Bed bugs; Turigrino; Alemanes|Germans; Coreanos|Koreans; Amigos|Friends|New friends; Amor|Love; Grupo escolar|School group; Piedras|Stones|Pile of stones; Plaza del Obradoiro|Obradoiro; Tumba del Apóstol|Tomb of Saint James|Apostle's tomb; Santiago Apóstol|Saint James|Statue of Saint James; Abrazo al apóstol; Pórtico de la Gloria; Cola|Queue; Hórreo|Granary; Palloza; Amanecer|Sunrise; Atardecer|Sunset; Camino del Norte|Coastal route; Camino Portugués|Portuguese Way; Camino Primitivo; Vía de la Plata; Camino Francés|French Way; Camino Inglés
+9: Buen Camino; Ultreia|Ultreya; Codex Calixtinus|Códice Calixtino; Año Xacobeo|Holy Year|Xacobeo; Puerta Santa|Holy Door; Santo dos Croques|Head bump; Cruz de Santiago|Cross of Saint James; Azabache|Jet; Oficina del Peregrino|Pilgrim office; Transporte de mochilas|Jacotrans|Bag transfer|Luggage transfer; Taxi; Autobús|Bus; Tractor; Máquina expendedora|Vending machine; Lavadero|Public washhouse; Palomar|Dovecote; Molino|Windmills|Wind turbines; Muros de piedra; Calzada romana|Roman road; Gallina de Santo Domingo|Hen in the cathedral; Oca|Game of the goose|Juego de la Oca; Templarios|Templars; San Roque; San Juan de Ortega; Santo Domingo; Aymeric Picaud; Don Elías Valiña|Elías Valiña; Tomás el templario|Tomás de Manjarín; Paulo Coelho; Martin Sheen|The Way; Hape Kerkeling; Carlomagno|Charlemagne; Roldán|Roland; Napoleón|Napoleon route; Reina Lupa|Lupa; Pelayo; Atapuerca; Eunate; San Antón|Ruinas de San Antón; Catedral de León; Catedral de Burgos; Casa de Gaudí|Palacio de Gaudí; Maragato; Cecina; Morcilla; Mantecadas; Botillo; Percebes; Pimientos de Padrón|Padrón; Pedrón; Queimada; Orujo; Albariño|Ribeiro; Filloas; Lentejas|Lentils; Sopa de ajo|Garlic soup; Macarrones|Pasta; Ensalada mixta|Salad; Yogur|Yoghurt; Frutos secos|Nuts; Moras|Blackberries; Castañas|Chestnuts; Higos|Figs; Girasoles|Sunflowers; Amapolas|Poppies; Niebla|Fog; Nieve|Snow; Calor|Heat|Sun|Sol; Viento|Wind; Estrellas|Milky Way|Vía Láctea|Stars; Silencio|Silence; Músico callejero|Bagpipes|Gaitero|Gaita; Masajista|Massage; Esparadrapo|Tape; Imperdibles|Safety pins; Pinzas|Clothes pegs; Jabón|Soap; Toalla|Towel; Sábana|Sheets|Disposable sheets; Betadine; Navaja|Penknife; Pulsera|Bracelet; Bandera|Flag; Graffiti; Carta|Letters|Notes; Fotos|Photos; Exvoto|Old boots|Botas viejas; Quemar la ropa|Burning clothes; Monumento al peregrino; Santa Teresa; Canal de Castilla; Lavacolla; Negreira; Muxía; Libro de firmas|Guestbook; Cascos|Helmet|Helmets; Carrito|Trolley; Bebé|Pushchair; Silla de ruedas|Wheelchair; Monja|Nun|Nuns; Guardia Civil; Pastor|Shepherd
+G: Fuente del vino|Fuente de Irache|Wine fountain|Irache|Fuente de vino|Wine tap
++Pilgrim: Nearly half a million collected the certificate in recent years.
++Concha: Medieval pilgrims took one home as proof, and used it as a cup.
++Flecha amarilla: A Galician priest, Elías Valiña, painted the first ones in the 80s with leftover road paint.
++Albergue: Lights out at ten. Rustling plastic bags from five.
++Mochila: The rule: no more than a tenth of your weight. Nobody obeys, once.
++Ampollas: The main topic of conversation in thirty languages.
++Catedral de Santiago: You arrive, you sit down in the square, and you cry a bit.
++Bastón: Good for hills, dogs, and leaning on while saying something wise.
++Botas: Never new. That's advice, and also a scream.
++Credencial: A folding card you get stamped at every stop. Bars have the prettiest stamps.
++Compostela: You need the last 100 km on foot, or 200 by bike. It's written in Latin.
++Litera: The person above you is always the heaviest.
++Ronquidos: One man, forty victims.
++Menú del peregrino: Three courses, bread and wine. Wine for one means a bottle.
++Cruz de Ferro: You leave a stone from home at its foot, along with whatever it means.
++Roncesvalles: Where Roland blew his horn too late, says the song.
++Iglesia: Cool, dark, open, and with somewhere to sit.
++Pulpo: Melide is the compulsory stop.
++Bicicleta: "Bicigrinos" ring a bell and get dirty looks.
++O Cebreiro: Thatched round houses, thick fog, and a hill you'll remember.
++Puente: Puente la Reina was built in the 1000s so pilgrims stopped being robbed by boatmen.
++Lluvia: In Galicia it isn't weather. It's a companion.
++Monte do Gozo: "Mount Joy": the first sight of the cathedral towers.
++Vino: The way crosses Navarra, La Rioja and El Bierzo. Somebody planned this well.
++Sarria: The most popular starting point, just over the 100 km you need.
++Barro: Navarra after rain adds two kilos to each boot.
++Tiritas: More useful than any prayer.
++Botafumeiro: It was partly to cover the smell of the pilgrims.
++Calabaza: The original water bottle, hung on the stick.
++Tarta de Santiago: Dessert of every single menu for the last 100 kilometres.
++Saint-Jean-Pied-de-Port: It's in France, and the first day goes straight up.
++Finisterre: "The end of the earth". Some keep walking until the sea says stop.
++Mojón: In Galicia they count down the distance to three decimal places.
+@animal|place|A wild animal you could see in Spain|A relative of the mole that swims in cold mountain streams. It has webbed feet and a long, bendy snout like a tiny trunk, and very few people have ever seen one.
+1: Lince ibérico|Iberian lynx|Lynx|Lince; Lobo|Wolf|Iberian wolf|Lobo ibérico; Jabalí|Wild boar|Boar; Oso pardo|Brown bear|Bear|Oso; Ciervo|Deer|Red deer|Stag; Zorro|Fox; Conejo|Rabbit
+3: Águila|Eagle|Golden eagle|Águila real; Buitre|Vulture|Griffon vulture|Buitre leonado; Cigüeña|Stork|White stork; Flamenco|Flamingo; Cabra montés|Ibex|Mountain goat|Iberian ibex; Ardilla|Squirrel|Red squirrel; Liebre|Hare; Erizo|Hedgehog; Lagarto|Lizard|Lagartija; Búho|Owl|Eagle owl|Búho real; Perdiz|Partridge; Delfín|Dolphin; Culebra|Snake|Serpiente; Rana|Frog; Murciélago|Bat; Nutria|Otter; Gaviota|Seagull|Gull; Quebrantahuesos|Bearded vulture|Lammergeier; Rebeco|Chamois|Sarrio; Toro|Bull; Águila imperial|Imperial eagle|Spanish imperial eagle; Tejón|Badger; Halcón|Falcon|Peregrine falcon; Víbora|Viper; Ballena|Whale; Corzo|Roe deer; Tortuga|Turtle|Tortoise; Pato|Duck|Mallard
+8: Gamo|Fallow deer; Muflón|Mouflon; Arruí|Barbary sheep; Gineta|Genet; Meloncillo|Mongoose|Egyptian mongoose; Gato montés|Wildcat; Garduña|Beech marten|Marten; Marta|Pine marten; Comadreja|Weasel; Hurón|Ferret|Turón|Polecat; Armiño|Stoat|Ermine; Visón|Mink|European mink; Marmota|Marmot; Castor|Beaver; Lirón|Dormouse|Lirón careto; Topo|Mole; Musaraña|Shrew; Ratón|Mouse|Field mouse; Rata|Rat; Topillo|Vole; Mapache|Raccoon; Caballo|Wild horse|Horse; Pottoka; Mono de Gibraltar|Barbary macaque|Monkey; Camaleón|Chameleon; Salamandra|Salamander; Tritón|Newt; Sapo|Toad; Salamanquesa|Gecko; Lagarto ocelado|Ocellated lizard; Lagarto gigante|Giant lizard|Lagarto gigante de El Hierro; Galápago|Terrapin; Tortuga mora|Spur-thighed tortoise; Tortuga boba|Loggerhead turtle; Buitre negro|Black vulture; Alimoche|Egyptian vulture; Milano|Kite|Red kite|Milano real; Cernícalo|Kestrel; Ratonero|Buzzard; Azor|Goshawk; Gavilán|Sparrowhawk; Águila pescadora|Osprey; Lechuza|Barn owl; Mochuelo|Little owl; Cárabo|Tawny owl; Cigüeña negra|Black stork; Garza|Heron|Grey heron; Garcilla|Egret|Cattle egret; Grulla|Crane; Abubilla|Hoopoe; Abejaruco|Bee-eater; Martín pescador|Kingfisher; Golondrina|Swallow; Vencejo|Swift; Gorrión|Sparrow; Urraca|Magpie; Cuervo|Raven|Crow; Grajilla|Jackdaw; Rabilargo|Azure-winged magpie; Petirrojo|Robin; Jilguero|Goldfinch; Mirlo|Blackbird; Ruiseñor|Nightingale; Pájaro carpintero|Woodpecker|Pito real; Cuco|Cuckoo; Paloma|Pigeon|Wood pigeon; Tórtola|Turtle dove; Codorniz|Quail; Faisán|Pheasant; Avutarda|Bustard|Great bustard; Sisón|Little bustard; Urogallo|Capercaillie; Cormorán|Cormorant; Frailecillo|Puffin; Canario|Canary; Cotorra|Parakeet|Monk parakeet; Orca|Killer whale; Cachalote|Sperm whale; Calderón|Pilot whale; Marsopa|Porpoise; Foca monje|Monk seal|Seal|Foca; Tiburón|Shark; Medusa|Jellyfish; Pulpo|Octopus; Caballito de mar|Seahorse; Trucha|Trout; Salmón|Salmon; Anguila|Eel; Escorpión|Scorpion|Alacrán; Araña|Spider|Tarántula|Tarantula; Avispa|Wasp; Abeja|Bee; Mariposa|Butterfly; Luciérnaga|Firefly; Cigarra|Cicada; Grillo|Cricket; Mosquito; Hormiga|Ant; Caracol|Snail; Procesionaria|Pine processionary; Cangrejo|Crab
+9: Ferreret|Mallorcan midwife toad|Sapo partero|Midwife toad; Fartet; Samaruc; Lamprea|Lamprey; Esturión|Sturgeon; Siluro|Catfish; Carpa|Carp; Lucio|Pike; Barbo|Barbel; Raya|Manta|Ray; Atún|Tuna; Pez espada|Swordfish; Pez luna|Sunfish; Morena|Moray eel; Mero|Grouper; Nacra|Fan mussel; Posidonia; Erizo de mar|Sea urchin; Estrella de mar|Starfish; Coral rojo|Red coral; Rorcual|Fin whale; Zifio|Beaked whale; Musgaño|Water shrew; Topillo de Cabrera; Topillo nival|Snow vole; Rata de agua|Water vole; Conejo de Fuerteventura; Ardilla moruna|Barbary ground squirrel; Erizo moruno|Algerian hedgehog; Nóctulo|Greater noctule; Murciélago orejudo de Tenerife|Orejudo; Coipú|Coypu; Perro asilvestrado|Feral dog; Vaca marismeña; Caballo de Przewalski|Przewalski's horse; Bisonte|Bison|European bison; Burro|Donkey|Wild donkey; Uro; Asno; Culebra de escalera|Ladder snake; Culebra bastarda|Montpellier snake; Culebra de collar|Grass snake; Culebra viperina; Culebra de herradura; Víbora hocicuda|Lataste's viper; Víbora de Seoane; Lución|Slow worm; Eslizón|Skink; Culebrilla ciega|Worm lizard; Lagarto verdinegro; Lagarto verde; Lagartija de las Pitiusas|Ibiza wall lizard; Lagarto tizón; Gallipato|Ribbed newt; Tritón del Montseny|Montseny newt; Sapo corredor; Sapo de espuelas; Ranita de San Antonio|Tree frog; Rana pirenaica; Calamón|Purple swamphen; Focha|Coot; Focha moruna; Garza imperial|Purple heron; Espátula|Spoonbill; Morito|Ibis|Glossy ibis; Ibis eremita|Bald ibis; Avetoro|Bittern; Martinete|Night heron; Malvasía cabeciblanca|White-headed duck|Malvasía; Cerceta pardilla|Marbled teal; Ánsar|Goose|Greylag goose|Ganso; Tarro blanco|Shelduck; Porrón|Pochard; Somormujo|Grebe; Avoceta|Avocet; Cigüeñuela|Stilt; Chorlitejo|Plover; Correlimos|Sandpiper; Ostrero|Oystercatcher; Canastera; Gaviota de Audouin|Audouin's gull; Charrán|Tern; Fumarel; Alcatraz|Gannet; Pardela|Shearwater|Pardela balear; Paíño|Storm petrel; Arao|Guillemot; Alca|Razorbill; Ortega; Ganga|Sandgrouse; Alcaraván|Stone curlew; Hubara|Houbara bustard; Corredor sahariano; Alondra de Dupont|Ricotí|Dupont's lark; Alondra|Lark; Cogujada; Lavandera|Wagtail; Mirlo acuático|Dipper; Chochín|Wren; Acentor; Collalba|Wheatear; Tarabilla; Roquero; Zorzal|Thrush; Curruca|Warbler; Reyezuelo|Goldcrest; Papamoscas; Carbonero|Great tit; Herrerillo|Blue tit; Mito; Trepador|Nuthatch; Treparriscos|Wallcreeper; Agateador; Oropéndola|Golden oriole; Alcaudón|Shrike; Arrendajo|Jay; Chova|Chough|Chova piquirroja; Corneja; Estornino|Starling; Pinzón azul|Blue chaffinch; Pinzón|Chaffinch; Verdecillo|Serin; Verderón; Lúgano; Camachuelo; Piquituerto|Crossbill; Escribano|Bunting; Triguero; Carraca|Roller; Chotacabras|Nightjar; Torcecuello; Autillo|Scops owl; Búho chico; Paloma rabiche|Rabiche|Laurel pigeon; Paloma turqué; Perdiz nival|Ptarmigan; Perdiz pardilla; Codorniz canaria; Elanio azul|Black-winged kite|Elanio; Águila perdicera|Bonelli's eagle; Águila calzada|Booted eagle; Águila culebrera|Short-toed eagle; Aguilucho|Harrier; Alcotán|Hobby; Esmerejón; Halcón de Eleonora|Eleonora's falcon; Primilla|Lesser kestrel; Isabelina|Graellsia|Spanish moon moth; Apolo|Apollo butterfly; Mariposa monarca|Monarch; Ciervo volante|Stag beetle; Escarabajo|Beetle|Dung beetle; Mantis|Praying mantis|Santateresa; Saltamontes|Grasshopper; Libélula|Dragonfly; Garrapata|Tick; Ciempiés|Centipede|Escolopendra; Lagarta; Mariquita|Ladybird; Babosa|Slug; Sanguijuela|Leech; Cangrejo de río|Crayfish|Cangrejo autóctono; Camarón; Jameíto|Jameito
+G: Desmán ibérico|Desmán|Iberian desman|Pyrenean desman|Desman|Desmán de los Pirineos
++Lince ibérico: From under 100 in 2002 to over 2,000 now. One of the great comebacks.
++Lobo: Villages still tell you which year they last came down in the snow.
++Jabalí: In Barcelona they've learned to open bins. One stole Shakira's handbag.
++Oso pardo: The Cantabrian ones walk past Asturian villages in search of cherries.
++Ciervo: In September the stags roar all night. People book hotels to hear it.
++Zorro: "Being a fox" is clever for him and an insult for her. The language needs work.
++Conejo: "Hispania" may come from the Phoenician for land of rabbits.
++Águila: It carries off everything in legends, from lambs to children.
++Buitre: Spain has over 90% of Europe's vultures.
++Cigüeña: Alfaro, in La Rioja, has over 100 nests on one church roof.
++Flamenco: Born grey. The pink comes from what they eat.
++Cabra montés: In Gredos they'll pose for a photo in exchange for nothing.
++Ardilla: The saying is that one could once cross Spain without touching the ground.
++Liebre: Sleeps with its eyes open, they say.
++Erizo: Comes out at night and eats your slugs for free.
++Lagarto: "¡Lagarto, lagarto!" is what you say to keep bad luck away.
++Búho: In Spanish it's also the name of the night bus.
++Perdiz: Every Spanish fairy tale ends with them "happy and eating partridge".
++Delfín: Seen from the ferry in the Strait on a good day, and on a bad one too.
++Culebra: Most of them are harmless, and more scared than you.
++Rana: "Cuando las ranas críen pelo", when frogs grow hair: never.
++Murciélago: One saved Valencia, says the legend, so it sits on the city's coat of arms.
++Nutria: Back in Madrid's river, which nobody expected.
++Gaviota: Party logo, chip thief, and seaside alarm clock.
++Quebrantahuesos: "The bone-breaker" drops bones on rocks from the air and swallows the bits.
++Rebeco: It runs down cliffs that you'd need ropes for.
++Toro: Not strictly wild, but would you go and check?
++Águila imperial: White shoulders, and down to about 30 pairs in the 70s. Now over 800.
++Tejón: Digs whole flats underground, with bedrooms, and changes the sheets.
++Halcón: The fastest animal on Earth nests in Barcelona and Madrid.
++Víbora: Also someone's aunt.
++Ballena: They pass the coast of Catalonia each spring.
++Corzo: It barks. The first time, you'll think it's a very big dog.
++Tortuga: Loggerheads have started laying eggs on Spanish beaches, towels or no towels.
++Pato: "Paying the duck", pagar el pato, means taking the blame for others.
+@arbol|place|A tree, plant or flower you'd find in Spain|A fir left behind by the ice age. It grows wild only on a few mountains around Ronda and Grazalema, and its needles stick out all around the twig like a bottle brush.
+1: Olivo|Olive tree|Olive; Pino|Pine|Pine tree; Encina|Holm oak; Naranjo|Orange tree; Rosa|Rose|Rosal; Clavel|Carnation; Geranio|Geranium|Geraniums
+3: Almendro|Almond tree; Limonero|Lemon tree; Palmera|Palm tree|Palm; Romero|Rosemary; Tomillo|Thyme; Lavanda|Lavender; Amapola|Poppy|Poppies; Girasol|Sunflower; Roble|Oak; Castaño|Chestnut tree|Chestnut; Eucalipto|Eucalyptus; Ciprés|Cypress; Higuera|Fig tree; Buganvilla|Bougainvillea; Jazmín|Jasmine; Alcornoque|Cork oak; Chopo|Poplar|Álamo; Azahar|Orange blossom; Cerezo|Cherry tree; Drago|Dragon tree; Chumbera|Prickly pear|Cactus; Haya|Beech; Margarita|Daisy; Vid|Vine|Grapevine|Parra; Laurel|Bay tree; Plátano de sombra|Plane tree; Madroño|Strawberry tree; Jara|Rockrose; Esparto|Esparto grass; Aloe vera|Aloe
+8: Pino piñonero|Stone pine; Pino canario|Canary pine; Pino silvestre|Scots pine; Pino carrasco|Aleppo pine; Abeto|Fir|Fir tree|Christmas tree; Sabina|Juniper|Sabina albar; Enebro; Tejo|Yew; Olmo|Elm; Fresno|Ash; Abedul|Birch; Aliso|Alder; Sauce|Willow|Weeping willow; Acebo|Holly; Avellano|Hazel; Nogal|Walnut tree; Quejigo; Rebollo|Melojo; Arce|Maple; Tilo|Lime tree|Linden; Algarrobo|Carob tree; Granado|Pomegranate tree; Manzano|Apple tree; Peral|Pear tree; Ciruelo|Plum tree; Melocotonero|Peach tree; Albaricoquero|Apricot tree; Membrillero|Quince tree; Morera|Mulberry; Níspero|Loquat; Caqui|Persimmon tree; Platanera|Banana plant|Banana tree; Aguacate|Avocado tree; Mandarino; Magnolio|Magnolia; Jacaranda; Acacia|Mimosa; Falsa acacia|Robinia; Ficus; Adelfa|Oleander; Hibisco|Hibiscus; Hortensia|Hydrangea; Camelia|Camellia; Petunia|Petunias; Gitanilla|Gitanillas; Dama de noche; Hiedra|Ivy; Glicinia|Wisteria; Lirio|Iris|Lily; Azucena|Madonna lily; Tulipán|Tulip; Narciso|Daffodil; Violeta|Violet; Pensamiento|Pansy; Crisantemo|Chrysanthemum; Flor de Pascua|Poinsettia; Azafrán|Saffron|Saffron crocus; Manzanilla|Camomile|Chamomile; Menta|Mint|Hierbabuena; Orégano|Oregano; Salvia|Sage; Albahaca|Basil; Perejil|Parsley; Hinojo|Fennel; Ortiga|Nettle; Cardo|Thistle; Diente de león|Dandelion; Trébol|Clover; Trigo|Wheat; Cebada|Barley; Maíz|Corn; Arroz|Rice; Algodón|Cotton; Remolacha|Sugar beet; Caña|Reed|Cane|Junco; Retama|Broom; Brezo|Heather; Tojo|Gorse|Aulaga; Zarza|Bramble|Zarzamora|Blackberry; Lentisco|Mastic; Mirto|Myrtle|Arrayán; Boj|Box|Boxwood; Musgo|Moss; Helecho|Fern; Pita|Agave|Century plant; Tajinaste|Tajinaste rojo; Palmito|Dwarf palm; Posidonia|Seagrass; Césped|Grass; Secuoya|Sequoia; Cedro|Cedar; Araucaria; Lechuga|Lettuce; Tomate|Tomato plant
+9: Edelweiss|Flor de nieve; Genciana|Gentian; Árnica|Arnica; Orquídea|Orchid|Wild orchid; Orquídea abejera|Bee orchid; Peonía|Peony; Dedalera|Foxglove|Digital; Acónito|Monkshood; Belladona; Estramonio|Jimsonweed; Mandrágora|Mandrake; Beleño|Henbane; Cicuta|Hemlock; Ruda|Rue; Verbena; Tila; Té de roca|Rock tea; Té de monte; Poleo|Pennyroyal; Ajedrea|Savory; Hisopo|Hyssop; Mejorana|Marjoram; Santolina; Siempreviva|Everlasting|Houseleek; Siempreviva gigante|Aeonium; Malva|Mallow; Borraja|Borage; Achicoria|Chicory; Verdolaga; Acedera|Sorrel; Tagarnina; Alcaparra|Caper|Alcaparrera; Regaliz|Liquorice; Zarzaparrilla; Madreselva|Honeysuckle; Clemátide|Clematis; Muérdago|Mistletoe; Endrino|Blackthorn|Sloe; Majuelo|Hawthorn|Espino blanco; Escaramujo|Dog rose; Serbal|Rowan; Mostajo; Cornicabra|Terebinth; Zumaque|Sumac; Acebuche|Wild olive; Labiérnago; Aladierno; Durillo|Viburnum; Coscoja|Kermes oak; Roble carballo|Carballo; Taray|Tamarisk; Albaida; Bufalaga; Torvisco; Romerina; Gayuba|Bearberry; Arándano|Bilberry; Rododendro|Rhododendron; Ojaranzo; Loro; Laurisilva; Viñátigo; Barbusano; Til; Faya; Acebiño; Mocán; Marmulán; Sabina canaria|Sabina de El Hierro; Palmera canaria|Canary palm; Cardón|Canary spurge; Tabaiba; Verode; Bejeque; Cardo corredor|Eryngium; Violeta del Teide|Teide violet; Estrella de las nieves|Plantago; Manzanilla de Sierra Nevada; Narciso de Sierra Nevada; Artos|Azufaifo|Ziziphus|Arto; Barrilla; Salicornia|Samphire|Glasswort; Limonium|Siempreviva azul; Azucena de mar|Sea daffodil; Barrón|Marram grass; Uña de gato|Hottentot fig; Uña de león; Cola de caballo|Horsetail; Nenúfar|Water lily; Espadaña|Bulrush; Lenteja de agua|Duckweed; Carrizo; Mimbrera|Osier|Wicker; Lino|Flax; Cáñamo|Hemp; Tabaco|Tobacco; Pimiento|Pepper plant; Chufa|Tiger nut; Caña de azúcar|Sugar cane; Vainilla; Alfalfa; Avena|Oats; Centeno|Rye; Escanda|Spelt; Lúpulo|Hops; Colza|Rapeseed; Jara pringosa; Jaguarzo; Cantueso|French lavender; Esparraguera|Wild asparagus; Gamón|Asphodel; Cebolla albarrana|Sea squill; Colchicum|Quitameriendas; Jacinto|Hyacinth; Gladiolo|Gladiolus; Dalia|Dahlia; Begonia; Fucsia|Fuchsia; Gardenia; Nardo|Tuberose; Celinda|Mock orange; Lila|Lilac; Alhelí|Wallflower|Stock; Aspidistra|Pilistra; Potos|Pothos; Cinta|Spider plant; Sansevieria|Snake plant|Lengua de suegra; Costilla de Adán|Monstera; Esparraguera de casa; Tronco de Brasil; Poto; Amor de hombre|Tradescantia; Ave del paraíso|Bird of paradise|Strelitzia; Yuca|Yucca; Washingtonia; Ceiba|Floss silk tree|Palo borracho; Braquiquito|Bottle tree; Árbol del amor|Judas tree; Árbol del paraíso|Oleaster; Casuarina; Ombú; Ginkgo; Castaño de Indias|Horse chestnut; Catalpa; Liquidámbar|Sweetgum; Ailanto|Tree of heaven; Tuya|Thuja|Arizónica; Pica|Pícea|Spruce; Alerce|Larch; Pino negro|Mountain pine; Pino salgareño|Laricio|Black pine; Pino resinero|Maritime pine; Tejo de Bermiego; Drago de Icod; Ciprés de Silos; Guernikako Arbola|Tree of Gernika|Árbol de Guernica; Trufa|Truffle; Níscalo|Mushroom|Seta; Amanita; Liquen|Lichen; Jaramago; Vinagreta|Wood sorrel|Agrios; Chirimoyo; Kiwi; Mango; Papaya; Pistachero|Pistachio tree; Almez|Hackberry; Serbal de cazadores
+G: Pinsapo|Spanish fir|Abies pinsapo
++Olivo: Some are over a thousand years old and still paying their way.
++Pino: Resin from Segovia's pines still gets tapped by hand.
++Encina: Its acorns turn into ham, by way of a pig.
++Naranjo: Smells of April in Seville. Don't eat the oranges, though.
++Rosa: On 23 April, all Catalonia gives one, with a book.
++Clavel: Behind the ear, on the balcony, or thrown at a singer.
++Geranio: The balcony flower that forgives everything.
++Almendro: The first to blossom, sometimes in January, and it always regrets it.
++Limonero: Every Mediterranean patio has one, and a neighbour who helps himself.
++Palmera: Elche has the biggest palm grove in Europe. The Moors planted it.
++Romero: Never buy the sprig a stranger puts in your hand in Granada.
++Tomillo: Pilgrimages, rabbits and stews all smell of it.
++Lavanda: Brihuega turns purple every July, and so do your photos.
++Amapola: Pick one and it dies in your hand. They're proud.
++Girasol: "Ser un girasol" would be a great insult for a politician.
++Roble: Basques swore their laws under one, in Gernika.
++Castaño: The Romans brought it, and autumn would be nothing without it.
++Eucalipto: It came from Australia for paper, and Galicia hasn't slept well since.
++Ciprés: Cemetery tree here. In Catalonia, two at the door mean you're welcome.
++Higuera: Never nap under one, says every grandfather. The shade is heavy.
++Buganvilla: Named after a French sailor. The real flowers are the tiny white bits.
++Jazmín: Málaga threads the buds into a ball, the biznaga, to wear at night.
++Alcornoque: Its bark is cut off every nine years. Every wine bottle knows it.
++Chopo: The line of poplars means there's a river.
++Azahar: Brides wore it, and it's still what you smell in Valencia by night.
++Cerezo: The Jerte valley turns white in about ten days, and Madrid turns up.
++Drago: Cut it and it bleeds red. The one in Icod may be some 800 years old.
++Chumbera: It came from Mexico. The fruit fights back.
++Haya: The Irati forest, in Navarra, is one of Europe's biggest.
++Margarita: He loves me, he loves me not. Cheat by counting first.
++Vid: Spain has more land under vines than any country.
++Laurel: One leaf in the lentils. Whoever gets it washes up, in some homes.
++Plátano de sombra: Lovely shade, terrible allergies.
++Madroño: Madrid's symbol. Eat too many and you'll get a headache, they say.
++Jara: Sticky leaves, white petals with a dark stain, and the smell of Extremadura.
++Esparto: Rope, baskets and espadrille soles, all from one tough grass.
++Aloe vera: On the windowsill, for burns, spots, and everything your aunt can think of.
